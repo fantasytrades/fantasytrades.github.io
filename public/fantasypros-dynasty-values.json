@@ -1,31 +1,31 @@
 {
   "source": "DynastyProcess Open Data",
   "generatedFor": "DynastyProcess dynasty 1QB",
-  "updatedAt": "2026-12-17T17:41:48.663Z",
-  "sourceUpdatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18T17:26:51.260Z",
+  "sourceUpdatedAt": "2026-12-18",
   "calculatorUrl": "https://calc.dynastyprocess.com/",
   "openDataUrl": "https://github.com/dynastyprocess/data",
   "file": "values.csv",
   "complete": true,
   "counts": {
-    "players": 609,
-    "byId": 605,
-    "byName": 609,
+    "players": 581,
+    "byId": 578,
+    "byName": 581,
     "picks": 72,
-    "unmatchedSleeperIds": 2,
+    "unmatchedSleeperIds": 1,
     "derivedPicks": 12,
     "fallbackPlayers": 0
   },
   "players": [
     {
       "name": "Jaxon Smith-Njigba",
-      "value": 10256,
+      "value": 10208,
       "source": "dynastyprocess-open-data",
       "id": "9488"
     },
     {
       "name": "Ja'Marr Chase",
-      "value": 10018,
+      "value": 9994,
       "source": "dynastyprocess-open-data",
       "id": "7564"
     },
@@ -37,55 +37,49 @@
     },
     {
       "name": "Jahmyr Gibbs",
-      "value": 9380,
+      "value": 9336,
       "source": "dynastyprocess-open-data",
       "id": "9221"
     },
     {
       "name": "Amon-Ra St. Brown",
-      "value": 9270,
+      "value": 9249,
       "source": "dynastyprocess-open-data",
       "id": "7547"
     },
     {
       "name": "CeeDee Lamb",
-      "value": 9184,
+      "value": 9162,
       "source": "dynastyprocess-open-data",
       "id": "6786"
     },
     {
       "name": "Justin Jefferson",
-      "value": 8619,
+      "value": 8783,
       "source": "dynastyprocess-open-data",
       "id": "6794"
     },
     {
       "name": "Puka Nacua",
-      "value": 8439,
+      "value": 8559,
       "source": "dynastyprocess-open-data",
       "id": "9493"
     },
     {
       "name": "Kenneth Walker III",
-      "value": 8439,
+      "value": 8243,
       "source": "dynastyprocess-open-data",
       "id": "8151"
     },
     {
       "name": "Malik Nabers",
-      "value": 8243,
+      "value": 8204,
       "source": "dynastyprocess-open-data",
       "id": "11632"
     },
     {
-      "name": "Ashton Jeanty",
-      "value": 7864,
-      "source": "dynastyprocess-open-data",
-      "id": "12527"
-    },
-    {
       "name": "Jeremiyah Love",
-      "value": 7864,
+      "value": 7827,
       "source": "dynastyprocess-open-data",
       "id": "13287"
     },
@@ -96,502 +90,514 @@
       "id": "8138"
     },
     {
+      "name": "Ashton Jeanty",
+      "value": 7610,
+      "source": "dynastyprocess-open-data",
+      "id": "12527"
+    },
+    {
       "name": "Drake London",
-      "value": 7433,
+      "value": 7295,
       "source": "dynastyprocess-open-data",
       "id": "8112"
     },
     {
       "name": "Josh Allen",
-      "value": 6846,
+      "value": 6671,
       "source": "dynastyprocess-open-data",
       "id": "4984"
     },
     {
-      "name": "Chris Olave",
-      "value": 6814,
-      "source": "dynastyprocess-open-data",
-      "id": "8144"
-    },
-    {
       "name": "Tetairoa McMillan",
-      "value": 6261,
+      "value": 6563,
       "source": "dynastyprocess-open-data",
       "id": "12526"
     },
     {
-      "name": "Brock Bowers",
-      "value": 6188,
-      "source": "dynastyprocess-open-data",
-      "id": "11604"
-    },
-    {
-      "name": "Trey McBride",
-      "value": 6059,
-      "source": "dynastyprocess-open-data",
-      "id": "8130"
-    },
-    {
-      "name": "Garrett Wilson",
-      "value": 5988,
-      "source": "dynastyprocess-open-data",
-      "id": "8146"
-    },
-    {
-      "name": "Carnell Tate",
-      "value": 5876,
-      "source": "dynastyprocess-open-data",
-      "id": "13279"
-    },
-    {
-      "name": "Jonathan Taylor",
-      "value": 5794,
-      "source": "dynastyprocess-open-data",
-      "id": "6813"
-    },
-    {
-      "name": "Breece Hall",
-      "value": 5753,
-      "source": "dynastyprocess-open-data",
-      "id": "8155"
-    },
-    {
-      "name": "Nico Collins",
-      "value": 5620,
-      "source": "dynastyprocess-open-data",
-      "id": "7569"
-    },
-    {
-      "name": "Zay Flowers",
-      "value": 5541,
-      "source": "dynastyprocess-open-data",
-      "id": "9997"
-    },
-    {
-      "name": "Luther Burden III",
-      "value": 5502,
-      "source": "dynastyprocess-open-data",
-      "id": "12519"
-    },
-    {
-      "name": "Drake Maye",
-      "value": 5438,
-      "source": "dynastyprocess-open-data",
-      "id": "11564"
-    },
-    {
       "name": "Matthew Golden",
-      "value": 5412,
+      "value": 6486,
       "source": "dynastyprocess-open-data",
       "id": "12501"
     },
     {
+      "name": "Chris Olave",
+      "value": 6410,
+      "source": "dynastyprocess-open-data",
+      "id": "8144"
+    },
+    {
+      "name": "Brock Bowers",
+      "value": 6159,
+      "source": "dynastyprocess-open-data",
+      "id": "11604"
+    },
+    {
+      "name": "Jonathan Taylor",
+      "value": 6101,
+      "source": "dynastyprocess-open-data",
+      "id": "6813"
+    },
+    {
+      "name": "Garrett Wilson",
+      "value": 5821,
+      "source": "dynastyprocess-open-data",
+      "id": "8146"
+    },
+    {
+      "name": "Trey McBride",
+      "value": 5794,
+      "source": "dynastyprocess-open-data",
+      "id": "8130"
+    },
+    {
+      "name": "Nico Collins",
+      "value": 5753,
+      "source": "dynastyprocess-open-data",
+      "id": "7569"
+    },
+    {
+      "name": "Carnell Tate",
+      "value": 5528,
+      "source": "dynastyprocess-open-data",
+      "id": "13279"
+    },
+    {
       "name": "Parker Washington",
-      "value": 5287,
+      "value": 5312,
       "source": "dynastyprocess-open-data",
       "id": "9487"
     },
     {
+      "name": "Drake Maye",
+      "value": 5164,
+      "source": "dynastyprocess-open-data",
+      "id": "11564"
+    },
+    {
+      "name": "Christian McCaffrey",
+      "value": 5140,
+      "source": "dynastyprocess-open-data",
+      "id": "4034"
+    },
+    {
+      "name": "Luther Burden III",
+      "value": 5128,
+      "source": "dynastyprocess-open-data",
+      "id": "12519"
+    },
+    {
       "name": "De'Von Achane",
-      "value": 5237,
+      "value": 5116,
       "source": "dynastyprocess-open-data",
       "id": "9226"
     },
     {
-      "name": "Bucky Irving",
-      "value": 4835,
+      "name": "Breece Hall",
+      "value": 5116,
       "source": "dynastyprocess-open-data",
-      "id": "11584"
+      "id": "8155"
+    },
+    {
+      "name": "Zay Flowers",
+      "value": 5103,
+      "source": "dynastyprocess-open-data",
+      "id": "9997"
     },
     {
       "name": "Christian Watson",
-      "value": 4812,
+      "value": 5068,
       "source": "dynastyprocess-open-data",
       "id": "8167"
     },
     {
-      "name": "Colston Loveland",
-      "value": 4723,
-      "source": "dynastyprocess-open-data",
-      "id": "12517"
-    },
-    {
       "name": "DeVonta Smith",
-      "value": 4712,
+      "value": 4835,
       "source": "dynastyprocess-open-data",
       "id": "7525"
     },
     {
       "name": "George Pickens",
-      "value": 4570,
+      "value": 4756,
       "source": "dynastyprocess-open-data",
       "id": "8137"
     },
     {
+      "name": "Bucky Irving",
+      "value": 4591,
+      "source": "dynastyprocess-open-data",
+      "id": "11584"
+    },
+    {
       "name": "Bhayshul Tuten",
-      "value": 4559,
+      "value": 4329,
       "source": "dynastyprocess-open-data",
       "id": "12490"
     },
     {
       "name": "Joe Burrow",
-      "value": 4538,
+      "value": 4319,
       "source": "dynastyprocess-open-data",
       "id": "6770"
     },
     {
-      "name": "Christian McCaffrey",
-      "value": 4516,
-      "source": "dynastyprocess-open-data",
-      "id": "4034"
-    },
-    {
-      "name": "Patrick Mahomes II",
-      "value": 4350,
-      "source": "dynastyprocess-open-data",
-      "id": "4046"
-    },
-    {
-      "name": "Caleb Williams",
-      "value": 4179,
-      "source": "dynastyprocess-open-data",
-      "id": "11560"
-    },
-    {
-      "name": "Tee Higgins",
-      "value": 4140,
-      "source": "dynastyprocess-open-data",
-      "id": "6801"
-    },
-    {
-      "name": "Emeka Egbuka",
-      "value": 4006,
-      "source": "dynastyprocess-open-data",
-      "id": "12514"
-    },
-    {
-      "name": "Lamar Jackson",
-      "value": 3950,
-      "source": "dynastyprocess-open-data",
-      "id": "4881"
-    },
-    {
       "name": "Rome Odunze",
-      "value": 3922,
+      "value": 4160,
       "source": "dynastyprocess-open-data",
       "id": "11620"
     },
     {
+      "name": "Tee Higgins",
+      "value": 4150,
+      "source": "dynastyprocess-open-data",
+      "id": "6801"
+    },
+    {
+      "name": "Caleb Williams",
+      "value": 4150,
+      "source": "dynastyprocess-open-data",
+      "id": "11560"
+    },
+    {
+      "name": "Colston Loveland",
+      "value": 4102,
+      "source": "dynastyprocess-open-data",
+      "id": "12517"
+    },
+    {
+      "name": "Emeka Egbuka",
+      "value": 4035,
+      "source": "dynastyprocess-open-data",
+      "id": "12514"
+    },
+    {
       "name": "Sam LaPorta",
-      "value": 3796,
+      "value": 3831,
       "source": "dynastyprocess-open-data",
       "id": "10859"
     },
     {
+      "name": "Omarion Hampton",
+      "value": 3804,
+      "source": "dynastyprocess-open-data",
+      "id": "12507"
+    },
+    {
+      "name": "Patrick Mahomes II",
+      "value": 3804,
+      "source": "dynastyprocess-open-data",
+      "id": "4046"
+    },
+    {
+      "name": "Lamar Jackson",
+      "value": 3769,
+      "source": "dynastyprocess-open-data",
+      "id": "4881"
+    },
+    {
+      "name": "KC Concepcion Jr.",
+      "value": 3455,
+      "source": "dynastyprocess-open-data",
+      "id": "13298"
+    },
+    {
       "name": "Jordyn Tyson",
-      "value": 3630,
+      "value": 3423,
       "source": "dynastyprocess-open-data",
       "id": "13281"
     },
     {
       "name": "Brock Purdy",
-      "value": 3504,
+      "value": 3281,
       "source": "dynastyprocess-open-data",
       "id": "8183"
     },
     {
-      "name": "Trevor Lawrence",
-      "value": 3479,
-      "source": "dynastyprocess-open-data",
-      "id": "7523"
-    },
-    {
-      "name": "Jayden Daniels",
-      "value": 3359,
-      "source": "dynastyprocess-open-data",
-      "id": "11566"
-    },
-    {
-      "name": "Jameson Williams",
-      "value": 3343,
-      "source": "dynastyprocess-open-data",
-      "id": "8148"
-    },
-    {
-      "name": "KC Concepcion Jr.",
-      "value": 3335,
-      "source": "dynastyprocess-open-data",
-      "id": "13298"
-    },
-    {
-      "name": "C.J. Stroud",
-      "value": 3328,
-      "source": "dynastyprocess-open-data",
-      "id": "9758"
-    },
-    {
       "name": "Tyler Warren",
-      "value": 3152,
+      "value": 3281,
       "source": "dynastyprocess-open-data",
       "id": "12518"
     },
     {
-      "name": "Omarion Hampton",
-      "value": 3036,
+      "name": "Jayden Daniels",
+      "value": 3258,
       "source": "dynastyprocess-open-data",
-      "id": "12507"
+      "id": "11566"
     },
     {
       "name": "Javonte Williams",
-      "value": 2987,
+      "value": 3243,
       "source": "dynastyprocess-open-data",
       "id": "7588"
     },
     {
-      "name": "Jaylen Waddle",
-      "value": 2980,
+      "name": "Trevor Lawrence",
+      "value": 3190,
       "source": "dynastyprocess-open-data",
-      "id": "7526"
-    },
-    {
-      "name": "Harold Fannin Jr.",
-      "value": 2897,
-      "source": "dynastyprocess-open-data",
-      "id": "12506"
-    },
-    {
-      "name": "Kyren Williams",
-      "value": 2849,
-      "source": "dynastyprocess-open-data",
-      "id": "8150"
-    },
-    {
-      "name": "Tucker Kraft",
-      "value": 2829,
-      "source": "dynastyprocess-open-data",
-      "id": "9484"
+      "id": "7523"
     },
     {
       "name": "A.J. Brown",
-      "value": 2796,
+      "value": 3086,
       "source": "dynastyprocess-open-data",
       "id": "5859"
     },
     {
-      "name": "Isaiah Likely",
-      "value": 2764,
+      "name": "Harold Fannin Jr.",
+      "value": 3072,
       "source": "dynastyprocess-open-data",
-      "id": "8131"
+      "id": "12506"
     },
     {
-      "name": "Chase Brown",
-      "value": 2674,
+      "name": "Jameson Williams",
+      "value": 3036,
       "source": "dynastyprocess-open-data",
-      "id": "9224"
-    },
-    {
-      "name": "Jalen Hurts",
-      "value": 2668,
-      "source": "dynastyprocess-open-data",
-      "id": "6904"
+      "id": "8148"
     },
     {
       "name": "Ladd McConkey",
-      "value": 2606,
+      "value": 3022,
       "source": "dynastyprocess-open-data",
       "id": "11635"
     },
     {
-      "name": "Jordan Love",
-      "value": 2564,
+      "name": "Isaiah Likely",
+      "value": 2966,
       "source": "dynastyprocess-open-data",
-      "id": "6804"
+      "id": "8131"
     },
     {
-      "name": "Denzel Boston",
-      "value": 2486,
+      "name": "C.J. Stroud",
+      "value": 2897,
       "source": "dynastyprocess-open-data",
-      "id": "13346"
+      "id": "9758"
     },
     {
-      "name": "Dalton Kincaid",
-      "value": 2412,
+      "name": "Jaylen Waddle",
+      "value": 2783,
       "source": "dynastyprocess-open-data",
-      "id": "10236"
-    },
-    {
-      "name": "Makai Lemon",
-      "value": 2406,
-      "source": "dynastyprocess-open-data",
-      "id": "13294"
-    },
-    {
-      "name": "Saquon Barkley",
-      "value": 2323,
-      "source": "dynastyprocess-open-data",
-      "id": "4866"
-    },
-    {
-      "name": "Rashee Rice",
-      "value": 2295,
-      "source": "dynastyprocess-open-data",
-      "id": "10229"
-    },
-    {
-      "name": "D'Andre Swift",
-      "value": 2269,
-      "source": "dynastyprocess-open-data",
-      "id": "6790"
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "value": 2269,
-      "source": "dynastyprocess-open-data",
-      "id": "7553"
-    },
-    {
-      "name": "DJ Moore",
-      "value": 2247,
-      "source": "dynastyprocess-open-data",
-      "id": "4983"
+      "id": "7526"
     },
     {
       "name": "Jonah Coleman",
-      "value": 2226,
+      "value": 2700,
       "source": "dynastyprocess-open-data",
       "id": "13345"
     },
     {
-      "name": "Quinshon Judkins",
-      "value": 2149,
+      "name": "Kyren Williams",
+      "value": 2687,
       "source": "dynastyprocess-open-data",
-      "id": "12512"
+      "id": "8150"
     },
     {
-      "name": "Chuba Hubbard",
-      "value": 1836,
+      "name": "Jordan Love",
+      "value": 2594,
       "source": "dynastyprocess-open-data",
-      "id": "7594"
+      "id": "6804"
     },
     {
-      "name": "Dak Prescott",
-      "value": 1815,
+      "name": "Chase Brown",
+      "value": 2576,
       "source": "dynastyprocess-open-data",
-      "id": "3294"
-    },
-    {
-      "name": "DK Metcalf",
-      "value": 1810,
-      "source": "dynastyprocess-open-data",
-      "id": "5846"
-    },
-    {
-      "name": "Travis Etienne Jr.",
-      "value": 1798,
-      "source": "dynastyprocess-open-data",
-      "id": "7543"
+      "id": "9224"
     },
     {
       "name": "Blake Corum",
-      "value": 1789,
+      "value": 2516,
       "source": "dynastyprocess-open-data",
       "id": "11586"
     },
     {
+      "name": "Denzel Boston",
+      "value": 2475,
+      "source": "dynastyprocess-open-data",
+      "id": "13346"
+    },
+    {
+      "name": "Makai Lemon",
+      "value": 2457,
+      "source": "dynastyprocess-open-data",
+      "id": "13294"
+    },
+    {
+      "name": "Jalen Hurts",
+      "value": 2423,
+      "source": "dynastyprocess-open-data",
+      "id": "6904"
+    },
+    {
+      "name": "Rashee Rice",
+      "value": 2389,
+      "source": "dynastyprocess-open-data",
+      "id": "10229"
+    },
+    {
+      "name": "Quinshon Judkins",
+      "value": 2317,
+      "source": "dynastyprocess-open-data",
+      "id": "12512"
+    },
+    {
+      "name": "Dalton Kincaid",
+      "value": 2263,
+      "source": "dynastyprocess-open-data",
+      "id": "10236"
+    },
+    {
+      "name": "DJ Moore",
+      "value": 2232,
+      "source": "dynastyprocess-open-data",
+      "id": "4983"
+    },
+    {
+      "name": "D'Andre Swift",
+      "value": 2216,
+      "source": "dynastyprocess-open-data",
+      "id": "6790"
+    },
+    {
+      "name": "Saquon Barkley",
+      "value": 2164,
+      "source": "dynastyprocess-open-data",
+      "id": "4866"
+    },
+    {
+      "name": "Travis Etienne Jr.",
+      "value": 1889,
+      "source": "dynastyprocess-open-data",
+      "id": "7543"
+    },
+    {
+      "name": "Chuba Hubbard",
+      "value": 1875,
+      "source": "dynastyprocess-open-data",
+      "id": "7594"
+    },
+    {
+      "name": "Kyle Pitts Sr.",
+      "value": 1836,
+      "source": "dynastyprocess-open-data",
+      "id": "7553"
+    },
+    {
+      "name": "DK Metcalf",
+      "value": 1785,
+      "source": "dynastyprocess-open-data",
+      "id": "5846"
+    },
+    {
+      "name": "Tucker Kraft",
+      "value": 1660,
+      "source": "dynastyprocess-open-data",
+      "id": "9484"
+    },
+    {
       "name": "Jalen Coker",
-      "value": 1789,
+      "value": 1610,
       "source": "dynastyprocess-open-data",
       "id": "11646"
     },
     {
-      "name": "George Kittle",
-      "value": 1740,
-      "source": "dynastyprocess-open-data",
-      "id": "4217"
-    },
-    {
-      "name": "Omar Cooper Jr.",
-      "value": 1667,
-      "source": "dynastyprocess-open-data",
-      "id": "13276"
-    },
-    {
-      "name": "Kenyon Sadiq",
-      "value": 1554,
-      "source": "dynastyprocess-open-data",
-      "id": "13330"
-    },
-    {
       "name": "Jaylen Warren",
-      "value": 1504,
+      "value": 1565,
       "source": "dynastyprocess-open-data",
       "id": "8228"
     },
     {
-      "name": "Jadarian Price",
-      "value": 1500,
+      "name": "Kenyon Sadiq",
+      "value": 1483,
       "source": "dynastyprocess-open-data",
-      "id": "13286"
+      "id": "13330"
     },
     {
       "name": "Michael Wilson",
-      "value": 1452,
+      "value": 1375,
       "source": "dynastyprocess-open-data",
       "id": "10232"
     },
     {
+      "name": "Omar Cooper Jr.",
+      "value": 1369,
+      "source": "dynastyprocess-open-data",
+      "id": "13276"
+    },
+    {
       "name": "Josh Downs",
-      "value": 1435,
+      "value": 1369,
       "source": "dynastyprocess-open-data",
       "id": "9500"
     },
     {
+      "name": "George Kittle",
+      "value": 1306,
+      "source": "dynastyprocess-open-data",
+      "id": "4217"
+    },
+    {
+      "name": "Cam Skattebo",
+      "value": 1303,
+      "source": "dynastyprocess-open-data",
+      "id": "12481"
+    },
+    {
       "name": "Fernando Mendoza",
-      "value": 1401,
+      "value": 1282,
       "source": "dynastyprocess-open-data",
       "id": "13269"
     },
     {
-      "name": "Jared Goff",
-      "value": 1369,
+      "name": "Marvin Harrison Jr.",
+      "value": 1229,
       "source": "dynastyprocess-open-data",
-      "id": "3163"
+      "id": "11628"
+    },
+    {
+      "name": "Dak Prescott",
+      "value": 1217,
+      "source": "dynastyprocess-open-data",
+      "id": "3294"
+    },
+    {
+      "name": "Brian Thomas Jr.",
+      "value": 1200,
+      "source": "dynastyprocess-open-data",
+      "id": "11631"
+    },
+    {
+      "name": "Jadarian Price",
+      "value": 1121,
+      "source": "dynastyprocess-open-data",
+      "id": "13286"
+    },
+    {
+      "name": "Jordan Addison",
+      "value": 1100,
+      "source": "dynastyprocess-open-data",
+      "id": "9756"
+    },
+    {
+      "name": "TreVeyon Henderson",
+      "value": 1095,
+      "source": "dynastyprocess-open-data",
+      "id": "12529"
+    },
+    {
+      "name": "Zach Charbonnet",
+      "value": 1082,
+      "source": "dynastyprocess-open-data",
+      "id": "9753"
     },
     {
       "name": "Derrick Henry",
-      "value": 1273,
+      "value": 1062,
       "source": "dynastyprocess-open-data",
       "id": "3198"
     },
     {
       "name": "Antonio Williams",
-      "value": 1194,
+      "value": 1057,
       "source": "dynastyprocess-open-data",
       "id": "13301"
-    },
-    {
-      "name": "Marvin Harrison Jr.",
-      "value": 1186,
-      "source": "dynastyprocess-open-data",
-      "id": "11628"
-    },
-    {
-      "name": "Brian Thomas Jr.",
-      "value": 1175,
-      "source": "dynastyprocess-open-data",
-      "id": "11631"
-    },
-    {
-      "name": "Cam Skattebo",
-      "value": 1167,
-      "source": "dynastyprocess-open-data",
-      "id": "12481"
-    },
-    {
-      "name": "De'Zhaun Stribling",
-      "value": 1140,
-      "source": "dynastyprocess-open-data",
-      "id": "13417"
     },
     {
       "name": "Alec Pierce",
@@ -600,124 +606,136 @@
       "id": "8142"
     },
     {
-      "name": "TreVeyon Henderson",
-      "value": 1020,
-      "source": "dynastyprocess-open-data",
-      "id": "12529"
-    },
-    {
-      "name": "Jordan Addison",
-      "value": 1006,
-      "source": "dynastyprocess-open-data",
-      "id": "9756"
-    },
-    {
-      "name": "Jaxson Dart",
-      "value": 985,
-      "source": "dynastyprocess-open-data",
-      "id": "12508"
-    },
-    {
       "name": "Mike Evans",
-      "value": 985,
+      "value": 1020,
       "source": "dynastyprocess-open-data",
       "id": "2216"
     },
     {
+      "name": "Jared Goff",
+      "value": 1013,
+      "source": "dynastyprocess-open-data",
+      "id": "3163"
+    },
+    {
       "name": "Davante Adams",
-      "value": 983,
+      "value": 990,
       "source": "dynastyprocess-open-data",
       "id": "2133"
     },
     {
-      "name": "Zach Charbonnet",
-      "value": 960,
+      "name": "Cam Ward",
+      "value": 895,
       "source": "dynastyprocess-open-data",
-      "id": "9753"
-    },
-    {
-      "name": "Michael Pittman Jr.",
-      "value": 920,
-      "source": "dynastyprocess-open-data",
-      "id": "6819"
+      "id": "12522"
     },
     {
       "name": "Bo Nix",
-      "value": 905,
+      "value": 880,
       "source": "dynastyprocess-open-data",
       "id": "11563"
     },
     {
+      "name": "Michael Pittman Jr.",
+      "value": 866,
+      "source": "dynastyprocess-open-data",
+      "id": "6819"
+    },
+    {
       "name": "Justin Herbert",
-      "value": 897,
+      "value": 864,
       "source": "dynastyprocess-open-data",
       "id": "6797"
     },
     {
-      "name": "Brenton Strange",
-      "value": 870,
+      "name": "Emmett Johnson",
+      "value": 836,
       "source": "dynastyprocess-open-data",
-      "id": "9480"
+      "id": "13337"
     },
     {
-      "name": "Caleb Douglas",
-      "value": 864,
+      "name": "De'Zhaun Stribling",
+      "value": 814,
       "source": "dynastyprocess-open-data",
-      "id": "13296"
+      "id": "13417"
+    },
+    {
+      "name": "Germie Bernard",
+      "value": 781,
+      "source": "dynastyprocess-open-data",
+      "id": "13274"
     },
     {
       "name": "Kyle Monangai",
-      "value": 840,
+      "value": 779,
       "source": "dynastyprocess-open-data",
       "id": "12534"
     },
     {
-      "name": "T.J. Hockenson",
-      "value": 773,
+      "name": "Caleb Douglas",
+      "value": 743,
       "source": "dynastyprocess-open-data",
-      "id": "5844"
+      "id": "13296"
     },
     {
-      "name": "Tyler Shough",
-      "value": 692,
+      "name": "Jaxson Dart",
+      "value": 726,
       "source": "dynastyprocess-open-data",
-      "id": "12545"
-    },
-    {
-      "name": "Terrance Ferguson",
-      "value": 680,
-      "source": "dynastyprocess-open-data",
-      "id": "12487"
-    },
-    {
-      "name": "Tank Dell",
-      "value": 673,
-      "source": "dynastyprocess-open-data",
-      "id": "9502"
-    },
-    {
-      "name": "Bryce Young",
-      "value": 653,
-      "source": "dynastyprocess-open-data",
-      "id": "9228"
+      "id": "12508"
     },
     {
       "name": "Josh Jacobs",
-      "value": 645,
+      "value": 721,
       "source": "dynastyprocess-open-data",
       "id": "5850"
     },
     {
+      "name": "T.J. Hockenson",
+      "value": 701,
+      "source": "dynastyprocess-open-data",
+      "id": "5844"
+    },
+    {
+      "name": "Jayden Higgins",
+      "value": 688,
+      "source": "dynastyprocess-open-data",
+      "id": "12484"
+    },
+    {
+      "name": "Adonai Mitchell",
+      "value": 681,
+      "source": "dynastyprocess-open-data",
+      "id": "11625"
+    },
+    {
+      "name": "Pat Bryant",
+      "value": 676,
+      "source": "dynastyprocess-open-data",
+      "id": "12492"
+    },
+    {
+      "name": "Bryce Young",
+      "value": 676,
+      "source": "dynastyprocess-open-data",
+      "id": "9228"
+    },
+    {
       "name": "Braelon Allen",
-      "value": 645,
+      "value": 653,
       "source": "dynastyprocess-open-data",
       "id": "11576"
     },
     {
-      "name": "Jayden Higgins",
+      "name": "Terrance Ferguson",
       "value": 638,
       "source": "dynastyprocess-open-data",
-      "id": "12484"
+      "id": "12487"
+    },
+    {
+      "name": "Jonathon Brooks",
+      "value": 636,
+      "source": "dynastyprocess-open-data",
+      "id": "11583"
     },
     {
       "name": "Terry McLaurin",
@@ -726,310 +744,310 @@
       "id": "5927"
     },
     {
-      "name": "Adonai Mitchell",
+      "name": "Tank Dell",
       "value": 621,
       "source": "dynastyprocess-open-data",
-      "id": "11625"
-    },
-    {
-      "name": "Emmett Johnson",
-      "value": 616,
-      "source": "dynastyprocess-open-data",
-      "id": "13337"
-    },
-    {
-      "name": "Chris Bell",
-      "value": 608,
-      "source": "dynastyprocess-open-data",
-      "id": "13311"
-    },
-    {
-      "name": "Germie Bernard",
-      "value": 601,
-      "source": "dynastyprocess-open-data",
-      "id": "13274"
-    },
-    {
-      "name": "Jonathon Brooks",
-      "value": 578,
-      "source": "dynastyprocess-open-data",
-      "id": "11583"
-    },
-    {
-      "name": "Cam Ward",
-      "value": 559,
-      "source": "dynastyprocess-open-data",
-      "id": "12522"
-    },
-    {
-      "name": "Jakobi Meyers",
-      "value": 550,
-      "source": "dynastyprocess-open-data",
-      "id": "5947"
-    },
-    {
-      "name": "Malachi Fields",
-      "value": 547,
-      "source": "dynastyprocess-open-data",
-      "id": "13285"
-    },
-    {
-      "name": "Wan'Dale Robinson",
-      "value": 533,
-      "source": "dynastyprocess-open-data",
-      "id": "8126"
-    },
-    {
-      "name": "Rhamondre Stevenson",
-      "value": 527,
-      "source": "dynastyprocess-open-data",
-      "id": "7611"
-    },
-    {
-      "name": "Eli Raridon",
-      "value": 487,
-      "source": "dynastyprocess-open-data",
-      "id": "13421"
-    },
-    {
-      "name": "Chig Okonkwo",
-      "value": 469,
-      "source": "dynastyprocess-open-data",
-      "id": "8210"
-    },
-    {
-      "name": "Tony Pollard",
-      "value": 454,
-      "source": "dynastyprocess-open-data",
-      "id": "5967"
-    },
-    {
-      "name": "Eli Stowers",
-      "value": 453,
-      "source": "dynastyprocess-open-data",
-      "id": "13349"
-    },
-    {
-      "name": "Stefon Diggs",
-      "value": 448,
-      "source": "dynastyprocess-open-data",
-      "id": "2449"
-    },
-    {
-      "name": "Baker Mayfield",
-      "value": 438,
-      "source": "dynastyprocess-open-data",
-      "id": "4892"
-    },
-    {
-      "name": "Khalil Shakir",
-      "value": 417,
-      "source": "dynastyprocess-open-data",
-      "id": "8134"
-    },
-    {
-      "name": "Ja'Kobi Lane",
-      "value": 410,
-      "source": "dynastyprocess-open-data",
-      "id": "13293"
-    },
-    {
-      "name": "Xavier Worthy",
-      "value": 405,
-      "source": "dynastyprocess-open-data",
-      "id": "11624"
-    },
-    {
-      "name": "Pat Bryant",
-      "value": 405,
-      "source": "dynastyprocess-open-data",
-      "id": "12492"
-    },
-    {
-      "name": "Romeo Doubs",
-      "value": 393,
-      "source": "dynastyprocess-open-data",
-      "id": "8121"
-    },
-    {
-      "name": "Ollie Gordon II",
-      "value": 387,
-      "source": "dynastyprocess-open-data",
-      "id": "12495"
-    },
-    {
-      "name": "Sam Darnold",
-      "value": 387,
-      "source": "dynastyprocess-open-data",
-      "id": "4943"
+      "id": "9502"
     },
     {
       "name": "Anthony Richardson Sr.",
-      "value": 376,
+      "value": 621,
       "source": "dynastyprocess-open-data",
       "id": "9229"
     },
     {
-      "name": "Quentin Johnston",
-      "value": 369,
+      "name": "Brenton Strange",
+      "value": 614,
       "source": "dynastyprocess-open-data",
-      "id": "9754"
+      "id": "9480"
     },
     {
-      "name": "Dallas Goedert",
-      "value": 369,
+      "name": "Stefon Diggs",
+      "value": 592,
       "source": "dynastyprocess-open-data",
-      "id": "5022"
+      "id": "2449"
+    },
+    {
+      "name": "Tony Pollard",
+      "value": 574,
+      "source": "dynastyprocess-open-data",
+      "id": "5967"
+    },
+    {
+      "name": "Chris Bell",
+      "value": 572,
+      "source": "dynastyprocess-open-data",
+      "id": "13311"
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "value": 563,
+      "source": "dynastyprocess-open-data",
+      "id": "7611"
+    },
+    {
+      "name": "Tyler Shough",
+      "value": 559,
+      "source": "dynastyprocess-open-data",
+      "id": "12545"
+    },
+    {
+      "name": "Jakobi Meyers",
+      "value": 519,
+      "source": "dynastyprocess-open-data",
+      "id": "5947"
+    },
+    {
+      "name": "Khalil Shakir",
+      "value": 499,
+      "source": "dynastyprocess-open-data",
+      "id": "8134"
+    },
+    {
+      "name": "Xavier Worthy",
+      "value": 448,
+      "source": "dynastyprocess-open-data",
+      "id": "11624"
+    },
+    {
+      "name": "Eli Stowers",
+      "value": 447,
+      "source": "dynastyprocess-open-data",
+      "id": "13349"
+    },
+    {
+      "name": "Romeo Doubs",
+      "value": 446,
+      "source": "dynastyprocess-open-data",
+      "id": "8121"
+    },
+    {
+      "name": "Eli Raridon",
+      "value": 442,
+      "source": "dynastyprocess-open-data",
+      "id": "13421"
+    },
+    {
+      "name": "Malachi Fields",
+      "value": 438,
+      "source": "dynastyprocess-open-data",
+      "id": "13285"
     },
     {
       "name": "RJ Harvey",
-      "value": 363,
+      "value": 425,
       "source": "dynastyprocess-open-data",
       "id": "12489"
     },
     {
-      "name": "J.J. McCarthy",
-      "value": 356,
+      "name": "Chig Okonkwo",
+      "value": 418,
       "source": "dynastyprocess-open-data",
-      "id": "11565"
+      "id": "8210"
     },
     {
-      "name": "Courtland Sutton",
-      "value": 336,
+      "name": "Michael Mayer",
+      "value": 389,
       "source": "dynastyprocess-open-data",
-      "id": "5045"
+      "id": "9482"
     },
     {
-      "name": "Oronde Gadsden II",
-      "value": 326,
+      "name": "Tre Tucker",
+      "value": 354,
       "source": "dynastyprocess-open-data",
-      "id": "12493"
+      "id": "10213"
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "value": 354,
+      "source": "dynastyprocess-open-data",
+      "id": "5872"
+    },
+    {
+      "name": "Ollie Gordon II",
+      "value": 348,
+      "source": "dynastyprocess-open-data",
+      "id": "12495"
     },
     {
       "name": "Jacory Croskey-Merritt",
-      "value": 322,
+      "value": 348,
       "source": "dynastyprocess-open-data",
       "id": "12533"
     },
     {
-      "name": "Matthew Stafford",
-      "value": 322,
+      "name": "Wan'Dale Robinson",
+      "value": 345,
       "source": "dynastyprocess-open-data",
-      "id": "421"
+      "id": "8126"
+    },
+    {
+      "name": "Tre' Harris",
+      "value": 329,
+      "source": "dynastyprocess-open-data",
+      "id": "12509"
+    },
+    {
+      "name": "David Montgomery",
+      "value": 320,
+      "source": "dynastyprocess-open-data",
+      "id": "5892"
+    },
+    {
+      "name": "Malik Washington",
+      "value": 318,
+      "source": "dynastyprocess-open-data",
+      "id": "11610"
     },
     {
       "name": "Mike Washington Jr.",
-      "value": 300,
+      "value": 315,
       "source": "dynastyprocess-open-data",
       "id": "13305"
     },
     {
       "name": "Ted Hurst III",
-      "value": 290,
+      "value": 314,
       "source": "dynastyprocess-open-data",
       "id": "13317"
     },
     {
-      "name": "Juwan Johnson",
-      "value": 278,
-      "source": "dynastyprocess-open-data",
-      "id": "7002"
-    },
-    {
-      "name": "Travis Kelce",
-      "value": 275,
-      "source": "dynastyprocess-open-data",
-      "id": "1466"
-    },
-    {
-      "name": "Travis Hunter",
-      "value": 273,
-      "source": "dynastyprocess-open-data",
-      "id": "12530"
-    },
-    {
       "name": "Kaelon Black",
-      "value": 270,
+      "value": 313,
       "source": "dynastyprocess-open-data",
       "id": "13414"
     },
     {
-      "name": "David Montgomery",
-      "value": 269,
+      "name": "Sam Darnold",
+      "value": 313,
       "source": "dynastyprocess-open-data",
-      "id": "5892"
+      "id": "4943"
+    },
+    {
+      "name": "Baker Mayfield",
+      "value": 304,
+      "source": "dynastyprocess-open-data",
+      "id": "4892"
     },
     {
       "name": "Rico Dowdle",
-      "value": 267,
+      "value": 303,
       "source": "dynastyprocess-open-data",
       "id": "7021"
     },
     {
-      "name": "Michael Penix Jr.",
-      "value": 262,
+      "name": "Travis Kelce",
+      "value": 290,
       "source": "dynastyprocess-open-data",
-      "id": "11559"
+      "id": "1466"
+    },
+    {
+      "name": "Quentin Johnston",
+      "value": 288,
+      "source": "dynastyprocess-open-data",
+      "id": "9754"
+    },
+    {
+      "name": "Ricky Pearsall",
+      "value": 288,
+      "source": "dynastyprocess-open-data",
+      "id": "11638"
+    },
+    {
+      "name": "Oronde Gadsden II",
+      "value": 283,
+      "source": "dynastyprocess-open-data",
+      "id": "12493"
     },
     {
       "name": "Jayden Reed",
-      "value": 253,
+      "value": 273,
       "source": "dynastyprocess-open-data",
       "id": "10222"
     },
     {
-      "name": "Deebo Samuel Sr.",
-      "value": 249,
+      "name": "Tyler Allgeier",
+      "value": 270,
       "source": "dynastyprocess-open-data",
-      "id": "5872"
+      "id": "8132"
     },
     {
-      "name": "Tre' Harris",
-      "value": 242,
+      "name": "Dallas Goedert",
+      "value": 253,
       "source": "dynastyprocess-open-data",
-      "id": "12509"
+      "id": "5022"
+    },
+    {
+      "name": "Chris Godwin Jr.",
+      "value": 250,
+      "source": "dynastyprocess-open-data",
+      "id": "4037"
+    },
+    {
+      "name": "Ja'Kobi Lane",
+      "value": 249,
+      "source": "dynastyprocess-open-data",
+      "id": "13293"
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "value": 249,
+      "source": "dynastyprocess-open-data",
+      "id": "11559"
+    },
+    {
+      "name": "Courtland Sutton",
+      "value": 246,
+      "source": "dynastyprocess-open-data",
+      "id": "5045"
+    },
+    {
+      "name": "J.J. McCarthy",
+      "value": 239,
+      "source": "dynastyprocess-open-data",
+      "id": "11565"
     },
     {
       "name": "Ryan Flournoy",
-      "value": 238,
+      "value": 235,
       "source": "dynastyprocess-open-data",
       "id": "11783"
     },
     {
-      "name": "Michael Mayer",
-      "value": 238,
+      "name": "Travis Hunter",
+      "value": 232,
       "source": "dynastyprocess-open-data",
-      "id": "9482"
+      "id": "12530"
     },
     {
-      "name": "Malik Willis",
-      "value": 213,
+      "name": "Jake Ferguson",
+      "value": 221,
       "source": "dynastyprocess-open-data",
-      "id": "8161"
-    },
-    {
-      "name": "Tre Tucker",
-      "value": 211,
-      "source": "dynastyprocess-open-data",
-      "id": "10213"
+      "id": "8110"
     },
     {
       "name": "Woody Marks",
-      "value": 210,
+      "value": 209,
       "source": "dynastyprocess-open-data",
       "id": "12474"
     },
     {
+      "name": "Ty Simpson",
+      "value": 204,
+      "source": "dynastyprocess-open-data",
+      "id": "13275"
+    },
+    {
       "name": "Jordan Mason",
-      "value": 202,
+      "value": 204,
       "source": "dynastyprocess-open-data",
       "id": "8408"
     },
     {
-      "name": "Ricky Pearsall",
+      "name": "Juwan Johnson",
       "value": 202,
       "source": "dynastyprocess-open-data",
-      "id": "11638"
+      "id": "7002"
     },
     {
       "name": "Rashid Shaheed",
@@ -1038,201 +1056,208 @@
       "id": "8676"
     },
     {
-      "name": "Hunter Henry",
-      "value": 201,
+      "name": "Aaron Jones Sr.",
+      "value": 199,
       "source": "dynastyprocess-open-data",
-      "id": "3214"
-    },
-    {
-      "name": "Chris Godwin Jr.",
-      "value": 197,
-      "source": "dynastyprocess-open-data",
-      "id": "4037"
+      "id": "4199"
     },
     {
       "name": "Kenny Gainwell",
-      "value": 196,
+      "value": 198,
       "source": "dynastyprocess-open-data",
       "id": "7567"
     },
     {
-      "name": "Malik Washington",
-      "value": 192,
+      "name": "Malik Willis",
+      "value": 196,
       "source": "dynastyprocess-open-data",
-      "id": "11610"
+      "id": "8161"
     },
     {
-      "name": "Tyler Allgeier",
-      "value": 191,
+      "name": "Josh Cameron",
+      "value": 196,
       "source": "dynastyprocess-open-data",
-      "id": "8132"
+      "id": "13394"
     },
     {
-      "name": "Ty Simpson",
-      "value": 190,
+      "name": "Matthew Stafford",
+      "value": 185,
       "source": "dynastyprocess-open-data",
-      "id": "13275"
-    },
-    {
-      "name": "Jake Ferguson",
-      "value": 190,
-      "source": "dynastyprocess-open-data",
-      "id": "8110"
-    },
-    {
-      "name": "Kirk Cousins",
-      "value": 179,
-      "source": "dynastyprocess-open-data",
-      "id": "1166"
-    },
-    {
-      "name": "Chris Rodriguez Jr.",
-      "value": 169,
-      "source": "dynastyprocess-open-data",
-      "id": "10219"
+      "id": "421"
     },
     {
       "name": "Dylan Sampson",
-      "value": 166,
+      "value": 185,
       "source": "dynastyprocess-open-data",
       "id": "12469"
     },
     {
       "name": "AJ Barner",
-      "value": 161,
+      "value": 184,
       "source": "dynastyprocess-open-data",
       "id": "11603"
     },
     {
-      "name": "Mark Andrews",
-      "value": 157,
-      "source": "dynastyprocess-open-data",
-      "id": "5012"
-    },
-    {
-      "name": "Jaylin Noel",
-      "value": 152,
-      "source": "dynastyprocess-open-data",
-      "id": "12536"
-    },
-    {
-      "name": "Mac Jones",
-      "value": 151,
-      "source": "dynastyprocess-open-data",
-      "id": "7527"
-    },
-    {
-      "name": "Tyreek Hill",
-      "value": 147,
-      "source": "dynastyprocess-open-data",
-      "id": "3321"
-    },
-    {
-      "name": "Aaron Jones Sr.",
-      "value": 145,
-      "source": "dynastyprocess-open-data",
-      "id": "4199"
-    },
-    {
-      "name": "Oscar Delp",
-      "value": 144,
-      "source": "dynastyprocess-open-data",
-      "id": "13319"
-    },
-    {
-      "name": "Brandon Aiyuk",
-      "value": 136,
-      "source": "dynastyprocess-open-data",
-      "id": "6803"
-    },
-    {
-      "name": "Konata Mumpfield",
-      "value": 135,
-      "source": "dynastyprocess-open-data",
-      "id": "12718"
-    },
-    {
-      "name": "Kyler Murray",
-      "value": 131,
-      "source": "dynastyprocess-open-data",
-      "id": "5849"
-    },
-    {
       "name": "Rachaad White",
-      "value": 129,
+      "value": 176,
       "source": "dynastyprocess-open-data",
       "id": "8136"
     },
     {
-      "name": "Pat Freiermuth",
-      "value": 126,
+      "name": "Tyreek Hill",
+      "value": 168,
       "source": "dynastyprocess-open-data",
-      "id": "7600"
-    },
-    {
-      "name": "Gunnar Helm",
-      "value": 123,
-      "source": "dynastyprocess-open-data",
-      "id": "12502"
-    },
-    {
-      "name": "Josh Cameron",
-      "value": 121,
-      "source": "dynastyprocess-open-data",
-      "id": "13394"
+      "id": "3321"
     },
     {
       "name": "Keon Coleman",
-      "value": 113,
+      "value": 161,
       "source": "dynastyprocess-open-data",
       "id": "11637"
     },
     {
+      "name": "Chris Rodriguez Jr.",
+      "value": 160,
+      "source": "dynastyprocess-open-data",
+      "id": "10219"
+    },
+    {
+      "name": "Pat Freiermuth",
+      "value": 158,
+      "source": "dynastyprocess-open-data",
+      "id": "7600"
+    },
+    {
+      "name": "Isaac TeSlaa",
+      "value": 143,
+      "source": "dynastyprocess-open-data",
+      "id": "12535"
+    },
+    {
+      "name": "Konata Mumpfield",
+      "value": 142,
+      "source": "dynastyprocess-open-data",
+      "id": "12718"
+    },
+    {
+      "name": "Darnell Washington",
+      "value": 137,
+      "source": "dynastyprocess-open-data",
+      "id": "9479"
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "value": 137,
+      "source": "dynastyprocess-open-data",
+      "id": "6803"
+    },
+    {
       "name": "Dontayvion Wicks",
-      "value": 109,
+      "value": 129,
       "source": "dynastyprocess-open-data",
       "id": "9486"
     },
     {
-      "name": "Matt Hibner",
-      "value": 107,
-      "source": "dynastyprocess-open-data"
+      "name": "Shedeur Sanders",
+      "value": 126,
+      "source": "dynastyprocess-open-data",
+      "id": "12524"
     },
     {
-      "name": "Dalton Schultz",
-      "value": 104,
+      "name": "Gunnar Helm",
+      "value": 122,
       "source": "dynastyprocess-open-data",
-      "id": "5001"
+      "id": "12502"
+    },
+    {
+      "name": "Jaylin Noel",
+      "value": 118,
+      "source": "dynastyprocess-open-data",
+      "id": "12536"
+    },
+    {
+      "name": "Hunter Henry",
+      "value": 117,
+      "source": "dynastyprocess-open-data",
+      "id": "3214"
+    },
+    {
+      "name": "Mark Andrews",
+      "value": 116,
+      "source": "dynastyprocess-open-data",
+      "id": "5012"
+    },
+    {
+      "name": "Kirk Cousins",
+      "value": 103,
+      "source": "dynastyprocess-open-data",
+      "id": "1166"
     },
     {
       "name": "Nicholas Singleton",
-      "value": 102,
+      "value": 101,
       "source": "dynastyprocess-open-data",
       "id": "13288"
     },
     {
       "name": "Kayshon Boutte",
-      "value": 102,
+      "value": 99,
       "source": "dynastyprocess-open-data",
       "id": "9504"
     },
     {
-      "name": "Chimere Dike",
-      "value": 97,
-      "source": "dynastyprocess-open-data",
-      "id": "12540"
-    },
-    {
       "name": "Keenan Allen",
-      "value": 96,
+      "value": 98,
       "source": "dynastyprocess-open-data",
       "id": "1479"
     },
     {
-      "name": "Rashod Bateman",
-      "value": 95,
+      "name": "Daniel Jones",
+      "value": 98,
       "source": "dynastyprocess-open-data",
-      "id": "7571"
+      "id": "5870"
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "value": 94,
+      "source": "dynastyprocess-open-data",
+      "id": "11655"
+    },
+    {
+      "name": "Oscar Delp",
+      "value": 94,
+      "source": "dynastyprocess-open-data",
+      "id": "13319"
+    },
+    {
+      "name": "Mac Jones",
+      "value": 93,
+      "source": "dynastyprocess-open-data",
+      "id": "7527"
+    },
+    {
+      "name": "Jerry Jeudy",
+      "value": 92,
+      "source": "dynastyprocess-open-data",
+      "id": "6783"
+    },
+    {
+      "name": "Kimani Vidal",
+      "value": 91,
+      "source": "dynastyprocess-open-data",
+      "id": "11647"
+    },
+    {
+      "name": "Devaughn Vele",
+      "value": 89,
+      "source": "dynastyprocess-open-data",
+      "id": "11834"
+    },
+    {
+      "name": "Brian Robinson Jr.",
+      "value": 88,
+      "source": "dynastyprocess-open-data",
+      "id": "8154"
     },
     {
       "name": "Max Klare",
@@ -1241,508 +1266,477 @@
       "id": "13278"
     },
     {
-      "name": "Kaleb Johnson",
-      "value": 86,
-      "source": "dynastyprocess-open-data",
-      "id": "12504"
-    },
-    {
-      "name": "Brian Robinson Jr.",
-      "value": 85,
-      "source": "dynastyprocess-open-data",
-      "id": "8154"
-    },
-    {
       "name": "DeMario Douglas",
-      "value": 84,
+      "value": 87,
       "source": "dynastyprocess-open-data",
       "id": "9501"
     },
     {
-      "name": "Greg Dulcich",
-      "value": 82,
-      "source": "dynastyprocess-open-data",
-      "id": "8172"
-    },
-    {
-      "name": "Cyrus Allen",
-      "value": 81,
-      "source": "dynastyprocess-open-data",
-      "id": "13413"
-    },
-    {
-      "name": "Geno Smith",
-      "value": 80,
-      "source": "dynastyprocess-open-data",
-      "id": "1373"
-    },
-    {
-      "name": "Tyrone Tracy Jr.",
-      "value": 80,
-      "source": "dynastyprocess-open-data",
-      "id": "11655"
-    },
-    {
-      "name": "Darnell Washington",
-      "value": 80,
-      "source": "dynastyprocess-open-data",
-      "id": "9479"
-    },
-    {
-      "name": "Tank Bigsby",
-      "value": 79,
-      "source": "dynastyprocess-open-data",
-      "id": "9225"
-    },
-    {
-      "name": "Mason Taylor",
-      "value": 78,
-      "source": "dynastyprocess-open-data",
-      "id": "12498"
-    },
-    {
-      "name": "Bryce Lance",
-      "value": 77,
-      "source": "dynastyprocess-open-data",
-      "id": "13420"
-    },
-    {
-      "name": "Daniel Jones",
-      "value": 74,
-      "source": "dynastyprocess-open-data",
-      "id": "5870"
-    },
-    {
-      "name": "Jalen McMillan",
-      "value": 72,
-      "source": "dynastyprocess-open-data",
-      "id": "11618"
-    },
-    {
-      "name": "Seth McGowan",
-      "value": 71,
-      "source": "dynastyprocess-open-data",
-      "id": "13424"
-    },
-    {
-      "name": "Zachariah Branch",
-      "value": 70,
-      "source": "dynastyprocess-open-data",
-      "id": "13320"
-    },
-    {
-      "name": "Devaughn Vele",
-      "value": 68,
-      "source": "dynastyprocess-open-data",
-      "id": "11834"
-    },
-    {
-      "name": "Shedeur Sanders",
-      "value": 67,
-      "source": "dynastyprocess-open-data",
-      "id": "12524"
-    },
-    {
-      "name": "Isaac TeSlaa",
-      "value": 67,
-      "source": "dynastyprocess-open-data",
-      "id": "12535"
-    },
-    {
-      "name": "Kimani Vidal",
-      "value": 66,
-      "source": "dynastyprocess-open-data",
-      "id": "11647"
-    },
-    {
-      "name": "Joe Milton III",
-      "value": 65,
-      "source": "dynastyprocess-open-data",
-      "id": "11557"
-    },
-    {
-      "name": "J.K. Dobbins",
-      "value": 64,
-      "source": "dynastyprocess-open-data",
-      "id": "6806"
-    },
-    {
-      "name": "Jerry Jeudy",
-      "value": 58,
-      "source": "dynastyprocess-open-data",
-      "id": "6783"
-    },
-    {
-      "name": "Jack Bech",
-      "value": 57,
-      "source": "dynastyprocess-open-data",
-      "id": "12483"
-    },
-    {
-      "name": "Aaron Rodgers",
-      "value": 52,
-      "source": "dynastyprocess-open-data",
-      "id": "96"
-    },
-    {
       "name": "Elic Ayomanor",
-      "value": 51,
+      "value": 85,
       "source": "dynastyprocess-open-data",
       "id": "12499"
     },
     {
-      "name": "Kevin Coleman Jr.",
-      "value": 49,
+      "name": "Kyler Murray",
+      "value": 83,
       "source": "dynastyprocess-open-data",
-      "id": "13338"
+      "id": "5849"
     },
     {
-      "name": "Mike Gesicki",
-      "value": 47,
+      "name": "Seth McGowan",
+      "value": 83,
       "source": "dynastyprocess-open-data",
-      "id": "4993"
+      "id": "13424"
     },
     {
-      "name": "Skyler Bell",
-      "value": 45,
+      "name": "Kaleb Johnson",
+      "value": 81,
       "source": "dynastyprocess-open-data",
-      "id": "13402"
+      "id": "12504"
     },
     {
-      "name": "Kyle Williams",
-      "value": 45,
+      "name": "Tank Bigsby",
+      "value": 81,
       "source": "dynastyprocess-open-data",
-      "id": "12547"
+      "id": "9225"
     },
     {
-      "name": "Colby Parkinson",
-      "value": 44,
+      "name": "Chimere Dike",
+      "value": 79,
       "source": "dynastyprocess-open-data",
-      "id": "6865"
-    },
-    {
-      "name": "Elijah Sarratt",
-      "value": 42,
-      "source": "dynastyprocess-open-data",
-      "id": "13268"
-    },
-    {
-      "name": "Samaje Perine",
-      "value": 42,
-      "source": "dynastyprocess-open-data",
-      "id": "4147"
-    },
-    {
-      "name": "Jacoby Brissett",
-      "value": 42,
-      "source": "dynastyprocess-open-data",
-      "id": "3257"
+      "id": "12540"
     },
     {
       "name": "Tyjae Spears",
-      "value": 41,
+      "value": 78,
       "source": "dynastyprocess-open-data",
       "id": "9508"
     },
     {
-      "name": "Jalen Nailor",
-      "value": 39,
+      "name": "Dalton Schultz",
+      "value": 77,
       "source": "dynastyprocess-open-data",
-      "id": "8180"
+      "id": "5001"
     },
     {
-      "name": "Carson Beck",
-      "value": 36,
+      "name": "Jalen McMillan",
+      "value": 76,
       "source": "dynastyprocess-open-data",
-      "id": "13272"
+      "id": "11618"
     },
     {
-      "name": "Keaton Mitchell",
-      "value": 36,
+      "name": "Jack Bech",
+      "value": 75,
       "source": "dynastyprocess-open-data",
-      "id": "9511"
+      "id": "12483"
     },
     {
-      "name": "Tez Johnson",
-      "value": 35,
+      "name": "Rashod Bateman",
+      "value": 75,
       "source": "dynastyprocess-open-data",
-      "id": "12485"
+      "id": "7571"
     },
     {
-      "name": "Drew Lock",
-      "value": 34,
+      "name": "Cyrus Allen",
+      "value": 74,
       "source": "dynastyprocess-open-data",
-      "id": "5854"
+      "id": "13413"
     },
     {
-      "name": "Jauan Jennings",
-      "value": 33,
+      "name": "Bryce Lance",
+      "value": 73,
       "source": "dynastyprocess-open-data",
-      "id": "7049"
+      "id": "13420"
     },
     {
-      "name": "Cade Otton",
-      "value": 33,
+      "name": "Mason Taylor",
+      "value": 67,
       "source": "dynastyprocess-open-data",
-      "id": "8111"
+      "id": "12498"
     },
     {
-      "name": "Tyquan Thornton",
-      "value": 33,
+      "name": "Zachariah Branch",
+      "value": 66,
       "source": "dynastyprocess-open-data",
-      "id": "8188"
-    },
-    {
-      "name": "MarShawn Lloyd",
-      "value": 32,
-      "source": "dynastyprocess-open-data",
-      "id": "11581"
-    },
-    {
-      "name": "Chris Brazzell II",
-      "value": 30,
-      "source": "dynastyprocess-open-data",
-      "id": "13353"
-    },
-    {
-      "name": "Calvin Ridley",
-      "value": 28,
-      "source": "dynastyprocess-open-data",
-      "id": "4981"
-    },
-    {
-      "name": "Troy Franklin",
-      "value": 27,
-      "source": "dynastyprocess-open-data",
-      "id": "11627"
-    },
-    {
-      "name": "Tua Tagovailoa",
-      "value": 27,
-      "source": "dynastyprocess-open-data",
-      "id": "6768"
-    },
-    {
-      "name": "Tory Horton",
-      "value": 26,
-      "source": "dynastyprocess-open-data",
-      "id": "12497"
-    },
-    {
-      "name": "Sam Roush",
-      "value": 26,
-      "source": "dynastyprocess-open-data",
-      "id": "13322"
-    },
-    {
-      "name": "Marlin Klein",
-      "value": 25,
-      "source": "dynastyprocess-open-data",
-      "id": "13307"
-    },
-    {
-      "name": "Roman Wilson",
-      "value": 24,
-      "source": "dynastyprocess-open-data",
-      "id": "11630"
-    },
-    {
-      "name": "Tyson Bagent",
-      "value": 23,
-      "source": "dynastyprocess-open-data",
-      "id": "11256"
-    },
-    {
-      "name": "Ray Davis",
-      "value": 23,
-      "source": "dynastyprocess-open-data",
-      "id": "11575"
-    },
-    {
-      "name": "Darnell Mooney",
-      "value": 22,
-      "source": "dynastyprocess-open-data",
-      "id": "7090"
-    },
-    {
-      "name": "Alvin Kamara",
-      "value": 22,
-      "source": "dynastyprocess-open-data",
-      "id": "4035"
-    },
-    {
-      "name": "Adam Randall",
-      "value": 21,
-      "source": "dynastyprocess-open-data",
-      "id": "13302"
-    },
-    {
-      "name": "Deshaun Watson",
-      "value": 21,
-      "source": "dynastyprocess-open-data",
-      "id": "4017"
-    },
-    {
-      "name": "Marcus Mariota",
-      "value": 21,
-      "source": "dynastyprocess-open-data",
-      "id": "2307"
-    },
-    {
-      "name": "Tyler Huntley",
-      "value": 20,
-      "source": "dynastyprocess-open-data",
-      "id": "7083"
-    },
-    {
-      "name": "Drew Allar",
-      "value": 20,
-      "source": "dynastyprocess-open-data",
-      "id": "13289"
-    },
-    {
-      "name": "Will Shipley",
-      "value": 20,
-      "source": "dynastyprocess-open-data",
-      "id": "11577"
-    },
-    {
-      "name": "Treylon Burks",
-      "value": 19,
-      "source": "dynastyprocess-open-data",
-      "id": "8135"
-    },
-    {
-      "name": "Jalen Milroe",
-      "value": 19,
-      "source": "dynastyprocess-open-data",
-      "id": "12510"
-    },
-    {
-      "name": "Cole Payton",
-      "value": 19,
-      "source": "dynastyprocess-open-data",
-      "id": "13335"
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "value": 18,
-      "source": "dynastyprocess-open-data",
-      "id": "10218"
-    },
-    {
-      "name": "Savion Williams",
-      "value": 18,
-      "source": "dynastyprocess-open-data",
-      "id": "12482"
-    },
-    {
-      "name": "Jack Strand",
-      "value": 18,
-      "source": "dynastyprocess-open-data",
-      "id": "NA"
-    },
-    {
-      "name": "Jaylen Wright",
-      "value": 18,
-      "source": "dynastyprocess-open-data",
-      "id": "11643"
-    },
-    {
-      "name": "Cade Klubnik",
-      "value": 18,
-      "source": "dynastyprocess-open-data",
-      "id": "13303"
+      "id": "13320"
     },
     {
       "name": "Kendrick Bourne",
-      "value": 18,
+      "value": 66,
       "source": "dynastyprocess-open-data",
       "id": "4454"
     },
     {
-      "name": "Evan Engram",
-      "value": 16,
+      "name": "Adam Randall",
+      "value": 64,
       "source": "dynastyprocess-open-data",
-      "id": "4066"
+      "id": "13302"
     },
     {
-      "name": "Christian Kirk",
-      "value": 15,
+      "name": "Ray Davis",
+      "value": 61,
       "source": "dynastyprocess-open-data",
-      "id": "4950"
+      "id": "11575"
     },
     {
-      "name": "Mack Hollins",
-      "value": 15,
+      "name": "Xavier Hutchinson",
+      "value": 61,
       "source": "dynastyprocess-open-data",
-      "id": "4177"
+      "id": "10218"
     },
     {
-      "name": "Elijah Arroyo",
-      "value": 15,
+      "name": "Greg Dulcich",
+      "value": 57,
       "source": "dynastyprocess-open-data",
-      "id": "12521"
+      "id": "8172"
     },
     {
-      "name": "Haynes King",
-      "value": 15,
+      "name": "Geno Smith",
+      "value": 56,
       "source": "dynastyprocess-open-data",
-      "id": "13415"
+      "id": "1373"
     },
     {
-      "name": "Calvin Austin III",
-      "value": 14,
-      "source": "dynastyprocess-open-data",
-      "id": "8125"
+      "name": "Matt Hibner",
+      "value": 56,
+      "source": "dynastyprocess-open-data"
     },
     {
-      "name": "Sione Vaki",
-      "value": 14,
+      "name": "Keaton Mitchell",
+      "value": 51,
       "source": "dynastyprocess-open-data",
-      "id": "11729"
+      "id": "9511"
     },
     {
-      "name": "Justin Fields",
-      "value": 14,
+      "name": "Jauan Jennings",
+      "value": 50,
       "source": "dynastyprocess-open-data",
-      "id": "7591"
+      "id": "7049"
     },
     {
-      "name": "Demarcus Robinson",
-      "value": 14,
+      "name": "Colby Parkinson",
+      "value": 50,
       "source": "dynastyprocess-open-data",
-      "id": "3286"
+      "id": "6865"
+    },
+    {
+      "name": "Alvin Kamara",
+      "value": 47,
+      "source": "dynastyprocess-open-data",
+      "id": "4035"
+    },
+    {
+      "name": "Kyle Williams",
+      "value": 46,
+      "source": "dynastyprocess-open-data",
+      "id": "12547"
+    },
+    {
+      "name": "Jacoby Brissett",
+      "value": 46,
+      "source": "dynastyprocess-open-data",
+      "id": "3257"
+    },
+    {
+      "name": "Cade Otton",
+      "value": 46,
+      "source": "dynastyprocess-open-data",
+      "id": "8111"
+    },
+    {
+      "name": "J.K. Dobbins",
+      "value": 45,
+      "source": "dynastyprocess-open-data",
+      "id": "6806"
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "value": 42,
+      "source": "dynastyprocess-open-data",
+      "id": "11581"
+    },
+    {
+      "name": "Tez Johnson",
+      "value": 40,
+      "source": "dynastyprocess-open-data",
+      "id": "12485"
+    },
+    {
+      "name": "Kevin Coleman Jr.",
+      "value": 38,
+      "source": "dynastyprocess-open-data",
+      "id": "13338"
     },
     {
       "name": "Emanuel Wilson",
-      "value": 14,
+      "value": 36,
       "source": "dynastyprocess-open-data",
       "id": "11435"
     },
     {
+      "name": "Darnell Mooney",
+      "value": 36,
+      "source": "dynastyprocess-open-data",
+      "id": "7090"
+    },
+    {
+      "name": "Joe Milton III",
+      "value": 36,
+      "source": "dynastyprocess-open-data",
+      "id": "11557"
+    },
+    {
+      "name": "Elijah Sarratt",
+      "value": 34,
+      "source": "dynastyprocess-open-data",
+      "id": "13268"
+    },
+    {
+      "name": "Carson Beck",
+      "value": 33,
+      "source": "dynastyprocess-open-data",
+      "id": "13272"
+    },
+    {
+      "name": "Roman Wilson",
+      "value": 33,
+      "source": "dynastyprocess-open-data",
+      "id": "11630"
+    },
+    {
+      "name": "Samaje Perine",
+      "value": 32,
+      "source": "dynastyprocess-open-data",
+      "id": "4147"
+    },
+    {
+      "name": "Marlin Klein",
+      "value": 32,
+      "source": "dynastyprocess-open-data",
+      "id": "13307"
+    },
+    {
+      "name": "Deshaun Watson",
+      "value": 31,
+      "source": "dynastyprocess-open-data",
+      "id": "4017"
+    },
+    {
+      "name": "Troy Franklin",
+      "value": 31,
+      "source": "dynastyprocess-open-data",
+      "id": "11627"
+    },
+    {
+      "name": "Tyquan Thornton",
+      "value": 31,
+      "source": "dynastyprocess-open-data",
+      "id": "8188"
+    },
+    {
+      "name": "Nate Boerkircher",
+      "value": 31,
+      "source": "dynastyprocess-open-data",
+      "id": "13299"
+    },
+    {
+      "name": "Jalen Nailor",
+      "value": 29,
+      "source": "dynastyprocess-open-data",
+      "id": "8180"
+    },
+    {
+      "name": "Mike Gesicki",
+      "value": 28,
+      "source": "dynastyprocess-open-data",
+      "id": "4993"
+    },
+    {
+      "name": "Treylon Burks",
+      "value": 28,
+      "source": "dynastyprocess-open-data",
+      "id": "8135"
+    },
+    {
+      "name": "Skyler Bell",
+      "value": 27,
+      "source": "dynastyprocess-open-data",
+      "id": "13402"
+    },
+    {
+      "name": "David Njoku",
+      "value": 27,
+      "source": "dynastyprocess-open-data",
+      "id": "4033"
+    },
+    {
+      "name": "Chris Brazzell II",
+      "value": 26,
+      "source": "dynastyprocess-open-data",
+      "id": "13353"
+    },
+    {
+      "name": "Jaylen Wright",
+      "value": 26,
+      "source": "dynastyprocess-open-data",
+      "id": "11643"
+    },
+    {
+      "name": "Will Shipley",
+      "value": 25,
+      "source": "dynastyprocess-open-data",
+      "id": "11577"
+    },
+    {
+      "name": "Cole Payton",
+      "value": 25,
+      "source": "dynastyprocess-open-data",
+      "id": "13335"
+    },
+    {
+      "name": "Barion Brown",
+      "value": 24,
+      "source": "dynastyprocess-open-data",
+      "id": "13533"
+    },
+    {
+      "name": "Sam Roush",
+      "value": 23,
+      "source": "dynastyprocess-open-data",
+      "id": "13322"
+    },
+    {
+      "name": "Raheim Sanders",
+      "value": 23,
+      "source": "dynastyprocess-open-data",
+      "id": "12472"
+    },
+    {
+      "name": "Sione Vaki",
+      "value": 23,
+      "source": "dynastyprocess-open-data",
+      "id": "11729"
+    },
+    {
+      "name": "Drew Allar",
+      "value": 23,
+      "source": "dynastyprocess-open-data",
+      "id": "13289"
+    },
+    {
+      "name": "Tommy Tremble",
+      "value": 21,
+      "source": "dynastyprocess-open-data",
+      "id": "7694"
+    },
+    {
+      "name": "Drew Lock",
+      "value": 20,
+      "source": "dynastyprocess-open-data",
+      "id": "5854"
+    },
+    {
+      "name": "Justice Hill",
+      "value": 20,
+      "source": "dynastyprocess-open-data",
+      "id": "5995"
+    },
+    {
+      "name": "Tory Horton",
+      "value": 20,
+      "source": "dynastyprocess-open-data",
+      "id": "12497"
+    },
+    {
+      "name": "Christian Kirk",
+      "value": 19,
+      "source": "dynastyprocess-open-data",
+      "id": "4950"
+    },
+    {
+      "name": "Kaytron Allen",
+      "value": 19,
+      "source": "dynastyprocess-open-data",
+      "id": "13405"
+    },
+    {
       "name": "Bam Knight",
-      "value": 14,
+      "value": 18,
       "source": "dynastyprocess-open-data",
       "id": "8122"
     },
     {
-      "name": "Jalon Daniels",
-      "value": 14,
+      "name": "Tyson Bagent",
+      "value": 17,
       "source": "dynastyprocess-open-data",
-      "id": "13425"
+      "id": "11256"
     },
     {
-      "name": "Jameis Winston",
-      "value": 14,
+      "name": "Savion Williams",
+      "value": 17,
       "source": "dynastyprocess-open-data",
-      "id": "2306"
+      "id": "12482"
     },
     {
-      "name": "David Njoku",
+      "name": "Colbie Young",
+      "value": 17,
+      "source": "dynastyprocess-open-data",
+      "id": "13477"
+    },
+    {
+      "name": "Calvin Ridley",
+      "value": 16,
+      "source": "dynastyprocess-open-data",
+      "id": "4981"
+    },
+    {
+      "name": "Mack Hollins",
+      "value": 16,
+      "source": "dynastyprocess-open-data",
+      "id": "4177"
+    },
+    {
+      "name": "Jordan James",
+      "value": 16,
+      "source": "dynastyprocess-open-data",
+      "id": "12467"
+    },
+    {
+      "name": "Marcus Mariota",
+      "value": 15,
+      "source": "dynastyprocess-open-data",
+      "id": "2307"
+    },
+    {
+      "name": "Marvin Mims Jr.",
+      "value": 15,
+      "source": "dynastyprocess-open-data",
+      "id": "9494"
+    },
+    {
+      "name": "Jalen Milroe",
+      "value": 15,
+      "source": "dynastyprocess-open-data",
+      "id": "12510"
+    },
+    {
+      "name": "Cade Klubnik",
+      "value": 15,
+      "source": "dynastyprocess-open-data",
+      "id": "13303"
+    },
+    {
+      "name": "Sean Tucker",
       "value": 14,
       "source": "dynastyprocess-open-data",
-      "id": "4033"
+      "id": "9506"
+    },
+    {
+      "name": "Dohnte Meyers",
+      "value": 13,
+      "source": "dynastyprocess-open-data",
+      "id": "13264"
     },
     {
       "name": "Cooper Kupp",
@@ -1751,58 +1745,94 @@
       "id": "4039"
     },
     {
-      "name": "Marvin Mims Jr.",
-      "value": 13,
-      "source": "dynastyprocess-open-data",
-      "id": "9494"
-    },
-    {
-      "name": "James Conner",
-      "value": 13,
-      "source": "dynastyprocess-open-data",
-      "id": "4137"
-    },
-    {
-      "name": "Jordan Watkins",
-      "value": 12,
-      "source": "dynastyprocess-open-data",
-      "id": "12634"
-    },
-    {
-      "name": "Eli Heidenreich",
-      "value": 12,
-      "source": "dynastyprocess-open-data",
-      "id": "13423"
-    },
-    {
-      "name": "Taylen Green",
-      "value": 12,
-      "source": "dynastyprocess-open-data",
-      "id": "13306"
-    },
-    {
       "name": "Trevor Etienne",
       "value": 12,
       "source": "dynastyprocess-open-data",
       "id": "12531"
     },
     {
-      "name": "Justice Hill",
-      "value": 11,
+      "name": "Evan Engram",
+      "value": 12,
       "source": "dynastyprocess-open-data",
-      "id": "5995"
+      "id": "4066"
     },
     {
-      "name": "Austin Ekeler",
-      "value": 11,
+      "name": "Devontez Walker",
+      "value": 12,
       "source": "dynastyprocess-open-data",
-      "id": "4663"
+      "id": "11629"
     },
     {
-      "name": "Joe Flacco",
+      "name": "Tua Tagovailoa",
+      "value": 12,
+      "source": "dynastyprocess-open-data",
+      "id": "6768"
+    },
+    {
+      "name": "Jahan Dotson",
+      "value": 12,
+      "source": "dynastyprocess-open-data",
+      "id": "8119"
+    },
+    {
+      "name": "Ty Johnson",
       "value": 11,
       "source": "dynastyprocess-open-data",
-      "id": "19"
+      "id": "6039"
+    },
+    {
+      "name": "Darius Slayton",
+      "value": 11,
+      "source": "dynastyprocess-open-data",
+      "id": "6149"
+    },
+    {
+      "name": "Cole Kmet",
+      "value": 11,
+      "source": "dynastyprocess-open-data",
+      "id": "6826"
+    },
+    {
+      "name": "Isiah Pacheco",
+      "value": 11,
+      "source": "dynastyprocess-open-data",
+      "id": "8205"
+    },
+    {
+      "name": "Isaiah Davis",
+      "value": 11,
+      "source": "dynastyprocess-open-data",
+      "id": "11571"
+    },
+    {
+      "name": "Elijah Arroyo",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "12521"
+    },
+    {
+      "name": "Malik Davis",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "8800"
+    },
+    {
+      "name": "Tommy DeVito",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "11292"
+    },
+    {
+      "name": "Theo Johnson",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "11597"
+    },
+    {
+      "name": "Justin Fields",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "7591"
     },
     {
       "name": "Jalen Royals",
@@ -1811,40 +1841,10 @@
       "id": "12505"
     },
     {
-      "name": "Dohnte Meyers",
+      "name": "James Conner",
       "value": 10,
       "source": "dynastyprocess-open-data",
-      "id": "13264"
-    },
-    {
-      "name": "Hollywood Brown",
-      "value": 10,
-      "source": "dynastyprocess-open-data",
-      "id": "5848"
-    },
-    {
-      "name": "Nate Boerkircher",
-      "value": 10,
-      "source": "dynastyprocess-open-data",
-      "id": "13299"
-    },
-    {
-      "name": "Devin Neal",
-      "value": 10,
-      "source": "dynastyprocess-open-data",
-      "id": "12476"
-    },
-    {
-      "name": "Colbie Young",
-      "value": 10,
-      "source": "dynastyprocess-open-data",
-      "id": "13477"
-    },
-    {
-      "name": "Zavion Thomas",
-      "value": 10,
-      "source": "dynastyprocess-open-data",
-      "id": "13411"
+      "id": "4137"
     },
     {
       "name": "Josh Cuevas",
@@ -1853,124 +1853,64 @@
       "id": "13273"
     },
     {
-      "name": "Andrei Iosivas",
+      "name": "Max Hurleman",
+      "value": 10,
+      "source": "dynastyprocess-open-data",
+      "id": "13200"
+    },
+    {
+      "name": "Taylen Green",
       "value": 9,
       "source": "dynastyprocess-open-data",
-      "id": "10226"
-    },
-    {
-      "name": "Isaiah Bond",
-      "value": 9,
-      "source": "dynastyprocess-open-data",
-      "id": "12503"
-    },
-    {
-      "name": "Cole Kmet",
-      "value": 9,
-      "source": "dynastyprocess-open-data",
-      "id": "6826"
-    },
-    {
-      "name": "Darius Slayton",
-      "value": 9,
-      "source": "dynastyprocess-open-data",
-      "id": "6149"
-    },
-    {
-      "name": "Jordan James",
-      "value": 9,
-      "source": "dynastyprocess-open-data",
-      "id": "12467"
-    },
-    {
-      "name": "Sean Tucker",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "9506"
-    },
-    {
-      "name": "Devontez Walker",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "11629"
-    },
-    {
-      "name": "Kaytron Allen",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "13405"
-    },
-    {
-      "name": "Tanner Koziol",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "13408"
-    },
-    {
-      "name": "Theo Johnson",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "11597"
-    },
-    {
-      "name": "Jordan Whittington",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "11623"
-    },
-    {
-      "name": "Lan Larison",
-      "value": 8,
-      "source": "dynastyprocess-open-data",
-      "id": "12969"
-    },
-    {
-      "name": "Devin Singletary",
-      "value": 7,
-      "source": "dynastyprocess-open-data",
-      "id": "6130"
-    },
-    {
-      "name": "Efton Chism III",
-      "value": 7,
-      "source": "dynastyprocess-open-data",
-      "id": "12542"
+      "id": "13306"
     },
     {
       "name": "Charlie Kolar",
-      "value": 7,
+      "value": 9,
       "source": "dynastyprocess-open-data",
       "id": "8127"
     },
     {
-      "name": "Jerome Ford",
-      "value": 7,
+      "name": "Jack Endries",
+      "value": 9,
       "source": "dynastyprocess-open-data",
-      "id": "8143"
+      "id": "13282"
     },
     {
-      "name": "Demond Claiborne",
-      "value": 7,
+      "name": "Jameis Winston",
+      "value": 9,
       "source": "dynastyprocess-open-data",
-      "id": "13347"
+      "id": "2306"
     },
     {
-      "name": "Isiah Pacheco",
-      "value": 7,
+      "name": "Jalon Daniels",
+      "value": 8,
       "source": "dynastyprocess-open-data",
-      "id": "8205"
+      "id": "13425"
     },
     {
-      "name": "Tyler Higbee",
-      "value": 7,
+      "name": "Hollywood Brown",
+      "value": 8,
       "source": "dynastyprocess-open-data",
-      "id": "3271"
+      "id": "5848"
     },
     {
-      "name": "Gardner Minshew II",
-      "value": 7,
+      "name": "Roschon Johnson",
+      "value": 8,
       "source": "dynastyprocess-open-data",
-      "id": "6011"
+      "id": "10235"
+    },
+    {
+      "name": "Demarcus Robinson",
+      "value": 8,
+      "source": "dynastyprocess-open-data",
+      "id": "3286"
+    },
+    {
+      "name": "Kalif Raymond",
+      "value": 8,
+      "source": "dynastyprocess-open-data",
+      "id": "3634"
     },
     {
       "name": "Chris Brooks",
@@ -1979,46 +1919,94 @@
       "id": "11370"
     },
     {
-      "name": "Isaiah Davis",
+      "name": "Noah Fant",
       "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "11571"
+      "id": "5857"
     },
     {
-      "name": "Kendre Miller",
+      "name": "Darius Cooper",
       "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "9757"
+      "id": "13150"
     },
     {
-      "name": "Ben Sinnott",
-      "value": 6,
+      "name": "Lan Larison",
+      "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "11596"
+      "id": "12969"
     },
     {
-      "name": "Najee Harris",
-      "value": 6,
+      "name": "Brashard Smith",
+      "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "7528"
+      "id": "12455"
     },
     {
-      "name": "Brenen Thompson",
-      "value": 6,
+      "name": "Jordan Watkins",
+      "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "13380"
+      "id": "12634"
     },
     {
-      "name": "Roschon Johnson",
-      "value": 6,
+      "name": "Audric Estime",
+      "value": 7,
       "source": "dynastyprocess-open-data",
-      "id": "10235"
+      "id": "11579"
     },
     {
-      "name": "Barion Brown",
+      "name": "Efton Chism III",
+      "value": 7,
+      "source": "dynastyprocess-open-data",
+      "id": "12542"
+    },
+    {
+      "name": "Devin Singletary",
+      "value": 7,
+      "source": "dynastyprocess-open-data",
+      "id": "6130"
+    },
+    {
+      "name": "Andrei Iosivas",
       "value": 6,
       "source": "dynastyprocess-open-data",
-      "id": "13533"
+      "id": "10226"
+    },
+    {
+      "name": "Mason Rudolph",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "4972"
+    },
+    {
+      "name": "Demond Claiborne",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "13347"
+    },
+    {
+      "name": "Corey Kiner",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "12491"
+    },
+    {
+      "name": "Brycen Tremayne",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "11157"
+    },
+    {
+      "name": "Dawson Knox",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "5906"
+    },
+    {
+      "name": "Tai Felton",
+      "value": 6,
+      "source": "dynastyprocess-open-data",
+      "id": "12496"
     },
     {
       "name": "Kyle McCord",
@@ -2027,214 +2015,112 @@
       "id": "12494"
     },
     {
-      "name": "Quinn Ewers",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "12500"
-    },
-    {
-      "name": "Malik Davis",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "8800"
-    },
-    {
-      "name": "Darren Waller",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "2505"
-    },
-    {
-      "name": "Brashard Smith",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "12455"
-    },
-    {
-      "name": "Trey Benson",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "11589"
-    },
-    {
-      "name": "Raheim Sanders",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "12472"
-    },
-    {
-      "name": "Jaydon Blue",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "12457"
-    },
-    {
-      "name": "Jalen Tolbert",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "8117"
-    },
-    {
-      "name": "Spencer Rattler",
-      "value": 6,
-      "source": "dynastyprocess-open-data",
-      "id": "11562"
-    },
-    {
-      "name": "Jack Endries",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "13282"
-    },
-    {
-      "name": "Jarquez Hunter",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "11569"
-    },
-    {
-      "name": "Justin Joly",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "13400"
-    },
-    {
-      "name": "Malik Benson",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "13329"
-    },
-    {
-      "name": "Tutu Atwell",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "7562"
-    },
-    {
-      "name": "Tanner McKee",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "9230"
-    },
-    {
-      "name": "J'Mari Taylor",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "13348"
-    },
-    {
-      "name": "Isaac Guerendo",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "11651"
-    },
-    {
-      "name": "Mason Rudolph",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "4972"
-    },
-    {
-      "name": "J. Michael Sturdivant",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "13770"
-    },
-    {
-      "name": "Xavier Legette",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "11626"
-    },
-    {
-      "name": "Luke McCaffrey",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "11650"
-    },
-    {
-      "name": "KeAndre Lambert-Smith",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "12670"
-    },
-    {
-      "name": "Audric Estime",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "11579"
-    },
-    {
-      "name": "Will Howard",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "12511"
-    },
-    {
-      "name": "Jaylin Lane",
-      "value": 5,
-      "source": "dynastyprocess-open-data",
-      "id": "12641"
-    },
-    {
       "name": "George Holani",
-      "value": 5,
+      "value": 6,
       "source": "dynastyprocess-open-data",
       "id": "12048"
     },
     {
-      "name": "Deion Burks",
-      "value": 4,
+      "name": "Xavier Legette",
+      "value": 6,
       "source": "dynastyprocess-open-data",
-      "id": "13333"
+      "id": "11626"
     },
     {
       "name": "DJ Giddens",
-      "value": 4,
+      "value": 5,
       "source": "dynastyprocess-open-data",
       "id": "12471"
     },
     {
-      "name": "Cedric Tillman",
-      "value": 4,
+      "name": "Trey Benson",
+      "value": 5,
       "source": "dynastyprocess-open-data",
-      "id": "10444"
+      "id": "11589"
     },
     {
-      "name": "Jahan Dotson",
-      "value": 4,
+      "name": "Brenen Thompson",
+      "value": 5,
       "source": "dynastyprocess-open-data",
-      "id": "8119"
+      "id": "13380"
     },
     {
-      "name": "LeQuint Allen Jr.",
-      "value": 4,
+      "name": "Darren Waller",
+      "value": 5,
       "source": "dynastyprocess-open-data",
-      "id": "12544"
-    },
-    {
-      "name": "Dyami Brown",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "7587"
-    },
-    {
-      "name": "Tommy Tremble",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "7694"
-    },
-    {
-      "name": "Ty Johnson",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "6039"
+      "id": "2505"
     },
     {
       "name": "Riley Leonard",
-      "value": 4,
+      "value": 5,
       "source": "dynastyprocess-open-data",
       "id": "12470"
+    },
+    {
+      "name": "Aaron Rodgers",
+      "value": 5,
+      "source": "dynastyprocess-open-data",
+      "id": "96"
+    },
+    {
+      "name": "Calvin Austin III",
+      "value": 5,
+      "source": "dynastyprocess-open-data",
+      "id": "8125"
+    },
+    {
+      "name": "Kendre Miller",
+      "value": 5,
+      "source": "dynastyprocess-open-data",
+      "id": "9757"
+    },
+    {
+      "name": "Jalen Tolbert",
+      "value": 5,
+      "source": "dynastyprocess-open-data",
+      "id": "8117"
+    },
+    {
+      "name": "Deion Burks",
+      "value": 5,
+      "source": "dynastyprocess-open-data",
+      "id": "13333"
+    },
+    {
+      "name": "KeAndre Lambert-Smith",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "12670"
+    },
+    {
+      "name": "Cody White",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "7039"
+    },
+    {
+      "name": "Spencer Rattler",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "11562"
+    },
+    {
+      "name": "Jake Tonges",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "8698"
+    },
+    {
+      "name": "Quinn Ewers",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "12500"
+    },
+    {
+      "name": "Jordan Whittington",
+      "value": 4,
+      "source": "dynastyprocess-open-data",
+      "id": "11623"
     },
     {
       "name": "John Metchie III",
@@ -2243,232 +2129,28 @@
       "id": "8147"
     },
     {
-      "name": "Olamide Zaccheaus",
+      "name": "Eli Heidenreich",
       "value": 4,
       "source": "dynastyprocess-open-data",
-      "id": "6271"
+      "id": "13423"
     },
     {
-      "name": "Tai Felton",
+      "name": "Tyler Higbee",
       "value": 4,
       "source": "dynastyprocess-open-data",
-      "id": "12496"
+      "id": "3271"
     },
     {
-      "name": "Noah Fant",
+      "name": "Austin Ekeler",
       "value": 4,
       "source": "dynastyprocess-open-data",
-      "id": "5857"
+      "id": "4663"
     },
     {
-      "name": "Kalif Raymond",
+      "name": "Bo Melton",
       "value": 4,
       "source": "dynastyprocess-open-data",
-      "id": "3634"
-    },
-    {
-      "name": "Eric Rivers Jr.",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "13316"
-    },
-    {
-      "name": "Dont'e Thornton Jr.",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "12541"
-    },
-    {
-      "name": "Noah Gray",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "7828"
-    },
-    {
-      "name": "Jeff Caldwell",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "13392"
-    },
-    {
-      "name": "Tahj Brooks",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "12543"
-    },
-    {
-      "name": "Garrett Nussmeier",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "13404"
-    },
-    {
-      "name": "Emari Demercado",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "11199"
-    },
-    {
-      "name": "Tyren Montgomery",
-      "value": 4,
-      "source": "dynastyprocess-open-data",
-      "id": "13600"
-    },
-    {
-      "name": "Isaiah Williams",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11608"
-    },
-    {
-      "name": "Erick All Jr.",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11592"
-    },
-    {
-      "name": "Kendrick Law",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "13412"
-    },
-    {
-      "name": "Thomas Fidone II",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "12715"
-    },
-    {
-      "name": "Tommy DeVito",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11292"
-    },
-    {
-      "name": "Darius Cooper",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "13150"
-    },
-    {
-      "name": "Reggie Virgil",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "13297"
-    },
-    {
-      "name": "Brevyn Spann-Ford",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11593"
-    },
-    {
-      "name": "Jacob Cowing",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11616"
-    },
-    {
-      "name": "Dameon Pierce",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "8129"
-    },
-    {
-      "name": "CJ Daniels",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "NA"
-    },
-    {
-      "name": "DeAndre Hopkins",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "1426"
-    },
-    {
-      "name": "Joshua Palmer",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "7670"
-    },
-    {
-      "name": "KaVontae Turpin",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "8917"
-    },
-    {
-      "name": "Ja'Tavion Sanders",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "11600"
-    },
-    {
-      "name": "Mitchell Evans",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "12473"
-    },
-    {
-      "name": "Zach Ertz",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "1339"
-    },
-    {
-      "name": "Corey Kiner",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "12491"
-    },
-    {
-      "name": "Dawson Knox",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "5906"
-    },
-    {
-      "name": "Seydou Traore",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "13429"
-    },
-    {
-      "name": "Jake Tonges",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "8698"
-    },
-    {
-      "name": "Jonnu Smith",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "4144"
-    },
-    {
-      "name": "CJ Donaldson",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "13277"
-    },
-    {
-      "name": "Dillon Gabriel",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "12486"
-    },
-    {
-      "name": "Davis Allen",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "10214"
-    },
-    {
-      "name": "Trey Lance",
-      "value": 3,
-      "source": "dynastyprocess-open-data",
-      "id": "7610"
+      "id": "8204"
     },
     {
       "name": "Davis Mills",
@@ -2477,16 +2159,148 @@
       "id": "7585"
     },
     {
-      "name": "Jaren Kanak",
+      "name": "Xavier Smith",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "13422"
+      "id": "11168"
     },
     {
-      "name": "Jake Bobo",
+      "name": "Tanner Koziol",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "10867"
+      "id": "13408"
+    },
+    {
+      "name": "Tanner McKee",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "9230"
+    },
+    {
+      "name": "Malik Benson",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13329"
+    },
+    {
+      "name": "Brevyn Spann-Ford",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11593"
+    },
+    {
+      "name": "Harrison Wallace III",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13670"
+    },
+    {
+      "name": "Luke McCaffrey",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11650"
+    },
+    {
+      "name": "Tutu Atwell",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "7562"
+    },
+    {
+      "name": "Isaiah Bond",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12503"
+    },
+    {
+      "name": "Trey Lance",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "7610"
+    },
+    {
+      "name": "Zavion Thomas",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13411"
+    },
+    {
+      "name": "Najee Harris",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "7528"
+    },
+    {
+      "name": "Dameon Pierce",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "8129"
+    },
+    {
+      "name": "Anthony Gould",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11762"
+    },
+    {
+      "name": "Noah Gray",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "7828"
+    },
+    {
+      "name": "CJ Daniels",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "NA"
+    },
+    {
+      "name": "LeQuint Allen Jr.",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12544"
+    },
+    {
+      "name": "Gardner Minshew II",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "6011"
+    },
+    {
+      "name": "Myles Price",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13075"
+    },
+    {
+      "name": "Tahj Brooks",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12543"
+    },
+    {
+      "name": "Garrett Nussmeier",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13404"
+    },
+    {
+      "name": "Xavier Restrepo",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12520"
+    },
+    {
+      "name": "CJ Donaldson",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13277"
+    },
+    {
+      "name": "Jam Miller",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13403"
     },
     {
       "name": "Dylan Laube",
@@ -2495,28 +2309,76 @@
       "id": "11574"
     },
     {
-      "name": "Kareem Hunt",
+      "name": "Sam Ehlinger",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "4098"
+      "id": "7583"
     },
     {
-      "name": "Carson Wentz",
+      "name": "Jake Bobo",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "3161"
+      "id": "10867"
     },
     {
-      "name": "Nick Westbrook-Ikhine",
+      "name": "Devin Neal",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "7496"
+      "id": "12476"
     },
     {
-      "name": "Joe Royer",
+      "name": "Ameer Abdullah",
       "value": 3,
       "source": "dynastyprocess-open-data",
-      "id": "13435"
+      "id": "2359"
+    },
+    {
+      "name": "Ben Sinnott",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11596"
+    },
+    {
+      "name": "Mitchell Evans",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12473"
+    },
+    {
+      "name": "Dillon Gabriel",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12486"
+    },
+    {
+      "name": "Jaylin Lane",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12641"
+    },
+    {
+      "name": "Erick All Jr.",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11592"
+    },
+    {
+      "name": "Joe Flacco",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "19"
+    },
+    {
+      "name": "Reggie Virgil",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "13297"
+    },
+    {
+      "name": "Isaac Guerendo",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11651"
     },
     {
       "name": "Jaleel McLaughlin",
@@ -2525,40 +2387,82 @@
       "id": "11439"
     },
     {
-      "name": "Roman Hemby",
+      "name": "Andy Dalton",
       "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "829"
+    },
+    {
+      "name": "Jacob Cowing",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11616"
+    },
+    {
+      "name": "Kareem Hunt",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "4098"
+    },
+    {
+      "name": "Thomas Fidone II",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "12715"
+    },
+    {
+      "name": "Ja'Tavion Sanders",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11600"
+    },
+    {
+      "name": "Emari Demercado",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11199"
+    },
+    {
+      "name": "Tyler Huntley",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "7083"
+    },
+    {
+      "name": "Isaiah Williams",
+      "value": 3,
+      "source": "dynastyprocess-open-data",
+      "id": "11608"
+    },
+    {
+      "name": "Roman Hemby",
+      "value": 2,
       "source": "dynastyprocess-open-data",
       "id": "13416"
     },
     {
-      "name": "Jake Browning",
+      "name": "Will Howard",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "6111"
+      "id": "12511"
     },
     {
-      "name": "Dean Connors",
+      "name": "KaVontae Turpin",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13315"
+      "id": "8917"
     },
     {
-      "name": "Luke Musgrave",
+      "name": "Jonnu Smith",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "9481"
+      "id": "4144"
     },
     {
-      "name": "Zach Wilson",
+      "name": "Blake Whiteheart",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "7538"
-    },
-    {
-      "name": "Aidan O'Connell",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "10866"
+      "id": "11201"
     },
     {
       "name": "Sam Howell",
@@ -2567,22 +2471,22 @@
       "id": "8162"
     },
     {
-      "name": "Will Levis",
+      "name": "J. Michael Sturdivant",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "9999"
+      "id": "13770"
     },
     {
-      "name": "Joe Mixon",
+      "name": "Jaydon Blue",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "4018"
+      "id": "12457"
     },
     {
-      "name": "Dallen Bentley",
+      "name": "Jerome Ford",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13577"
+      "id": "8143"
     },
     {
       "name": "Kenny Pickett",
@@ -2591,16 +2495,22 @@
       "id": "8160"
     },
     {
-      "name": "Jam Miller",
+      "name": "J'Mari Taylor",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13403"
+      "id": "13348"
     },
     {
-      "name": "Foster Moreau",
+      "name": "Jack Strand",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5985"
+      "id": "NA"
+    },
+    {
+      "name": "Joshua Palmer",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "7670"
     },
     {
       "name": "Elijah Higgins",
@@ -2609,75 +2519,46 @@
       "id": "10231"
     },
     {
-      "name": "DJ Rodgers",
-      "value": 2,
-      "source": "dynastyprocess-open-data"
-    },
-    {
-      "name": "Tyler Badie",
+      "name": "Jarquez Hunter",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "8208"
+      "id": "11569"
     },
     {
-      "name": "Elijah Moore",
+      "name": "Luke Musgrave",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "7596"
+      "id": "9481"
     },
     {
-      "name": "Michael Trigg",
+      "name": "Joe Fagnano",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13401"
+      "id": "13350"
     },
     {
-      "name": "Robert Henry Jr.",
+      "name": "Haynes King",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13418"
+      "id": "13415"
     },
     {
-      "name": "Austin Hooper",
+      "name": "Justin Joly",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "3202"
+      "id": "13400"
     },
     {
-      "name": "Jimmy Garoppolo",
+      "name": "Dallen Bentley",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "1837"
+      "id": "13577"
     },
     {
-      "name": "Andy Dalton",
+      "name": "Jalen Brooks",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "829"
-    },
-    {
-      "name": "Jarrett Stidham",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "6136"
-    },
-    {
-      "name": "Will Kacmarek",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "13434"
-    },
-    {
-      "name": "Tyrod Taylor",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "827"
-    },
-    {
-      "name": "Jimmy Horn Jr.",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "12523"
+      "id": "11034"
     },
     {
       "name": "Jared Wiley",
@@ -2686,124 +2567,34 @@
       "id": "11595"
     },
     {
-      "name": "Cade Stover",
+      "name": "Bauer Sharp",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "11599"
+      "id": "13308"
     },
     {
-      "name": "Greg Dortch",
+      "name": "Zach Wilson",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5970"
+      "id": "7538"
     },
     {
-      "name": "Josh Oliver",
+      "name": "Olamide Zaccheaus",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5973"
+      "id": "6271"
     },
     {
-      "name": "Sam Ehlinger",
+      "name": "Joe Mixon",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "7583"
+      "id": "4018"
     },
     {
-      "name": "Brady Cook",
+      "name": "Joshua Dobbs",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "12538"
-    },
-    {
-      "name": "Adam Trautman",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "6869"
-    },
-    {
-      "name": "Mitchell Trubisky",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "3976"
-    },
-    {
-      "name": "Skyy Moore",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "8168"
-    },
-    {
-      "name": "Josh Johnson",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "260"
-    },
-    {
-      "name": "Carsen Ryan",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "13580"
-    },
-    {
-      "name": "Dae'Quan Wright",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "13331"
-    },
-    {
-      "name": "Raheem Mostert",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "2749"
-    },
-    {
-      "name": "Jeremy McNichols",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "4219"
-    },
-    {
-      "name": "Rasheen Ali",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "11570"
-    },
-    {
-      "name": "Elijah Mitchell",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "7561"
-    },
-    {
-      "name": "Josh Whyle",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "10212"
-    },
-    {
-      "name": "John Michael Gyllenborg",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "13342"
-    },
-    {
-      "name": "Brandin Cooks",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "2197"
-    },
-    {
-      "name": "Kurtis Rourke",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "12477"
-    },
-    {
-      "name": "Nick Mullens",
-      "value": 2,
-      "source": "dynastyprocess-open-data",
-      "id": "4464"
+      "id": "4179"
     },
     {
       "name": "Luke Schoonmaker",
@@ -2812,70 +2603,70 @@
       "id": "10871"
     },
     {
-      "name": "Daniel Bellinger",
+      "name": "Carson Wentz",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "8225"
+      "id": "3161"
     },
     {
-      "name": "Jaydn Ott",
+      "name": "Cade Stover",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "13419"
+      "id": "11599"
     },
     {
-      "name": "Xavier Restrepo",
+      "name": "Lil'Jordan Humphrey",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "12520"
+      "id": "5938"
     },
     {
-      "name": "Brock Wright",
+      "name": "Elijah Mitchell",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "7891"
+      "id": "7561"
     },
     {
-      "name": "Jelani Woods",
+      "name": "Michael Trigg",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "8219"
+      "id": "13401"
     },
     {
-      "name": "Jeremy Ruckert",
+      "name": "Joe Royer",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "8145"
+      "id": "13435"
     },
     {
-      "name": "Riley Nowakowski",
+      "name": "Tyler Badie",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "NA"
+      "id": "8208"
     },
     {
-      "name": "Van Jefferson",
+      "name": "Aidan O'Connell",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "6853"
+      "id": "10866"
     },
     {
-      "name": "Ashton Dulin",
+      "name": "Tylan Wallace",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "6427"
+      "id": "7595"
     },
     {
-      "name": "Kyle Allen",
+      "name": "Davis Allen",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5127"
+      "id": "10214"
     },
     {
-      "name": "Phil Mafah",
+      "name": "Jeremy McNichols",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "12738"
+      "id": "4219"
     },
     {
       "name": "Hunter Long",
@@ -2884,28 +2675,52 @@
       "id": "7535"
     },
     {
-      "name": "Malachi Corley",
+      "name": "Will Levis",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "11617"
+      "id": "9999"
     },
     {
-      "name": "Jalin Hyatt",
+      "name": "Kaden Wetjen",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "9497"
+      "id": "13491"
     },
     {
-      "name": "Bo Melton",
+      "name": "Adam Trautman",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "8204"
+      "id": "6869"
     },
     {
-      "name": "Stetson Bennett IV",
+      "name": "Brady Cook",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "10857"
+      "id": "12538"
+    },
+    {
+      "name": "Tim Patrick",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "4351"
+    },
+    {
+      "name": "Jarrett Stidham",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6136"
+    },
+    {
+      "name": "Foster Moreau",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "5985"
+    },
+    {
+      "name": "Brandin Cooks",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "2197"
     },
     {
       "name": "Grant Calcaterra",
@@ -2914,22 +2729,46 @@
       "id": "8177"
     },
     {
+      "name": "Quintin Morris",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "7536"
+    },
+    {
+      "name": "Mitchell Trubisky",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "3976"
+    },
+    {
+      "name": "Ashton Dulin",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6427"
+    },
+    {
       "name": "Khalil Herbert",
       "value": 2,
       "source": "dynastyprocess-open-data",
       "id": "7608"
     },
     {
-      "name": "Antonio Gibson",
+      "name": "Dean Connors",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "6945"
+      "id": "13315"
     },
     {
-      "name": "Tanner Hudson",
+      "name": "Tyrod Taylor",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5409"
+      "id": "827"
+    },
+    {
+      "name": "Ben Skowronek",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "7757"
     },
     {
       "name": "Jawhar Jordan",
@@ -2938,280 +2777,196 @@
       "id": "11588"
     },
     {
+      "name": "Kyle Allen",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "5127"
+    },
+    {
+      "name": "Devin Duvernay",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6847"
+    },
+    {
+      "name": "A.J. Dillon",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6828"
+    },
+    {
+      "name": "Robert Henry Jr.",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "13418"
+    },
+    {
+      "name": "Michael Carter",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "7607"
+    },
+    {
+      "name": "Austin Hooper",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "3202"
+    },
+    {
+      "name": "Behren Morton",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "13295"
+    },
+    {
+      "name": "Jonathan Mingo",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "10225"
+    },
+    {
+      "name": "Kurtis Rourke",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "12477"
+    },
+    {
+      "name": "Chris Moore",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "3269"
+    },
+    {
+      "name": "Jaydn Ott",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "13419"
+    },
+    {
+      "name": "Jacob Saylors",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "11237"
+    },
+    {
+      "name": "DeeJay Dallas",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6931"
+    },
+    {
+      "name": "Brevin Jordan",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "7568"
+    },
+    {
+      "name": "Stetson Bennett IV",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "10857"
+    },
+    {
+      "name": "Cedric Tillman",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "10444"
+    },
+    {
+      "name": "Desmond Reid",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "13327"
+    },
+    {
+      "name": "Zach Ertz",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "1339"
+    },
+    {
+      "name": "Josh Whyle",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "10212"
+    },
+    {
+      "name": "Harrison Bryant",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "6850"
+    },
+    {
+      "name": "Case Keenum",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "1737"
+    },
+    {
+      "name": "Greg Dortch",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "5970"
+    },
+    {
+      "name": "Anthony Tyus III",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "12939"
+    },
+    {
+      "name": "Tyren Montgomery",
+      "value": 2,
+      "source": "dynastyprocess-open-data",
+      "id": "13600"
+    },
+    {
       "name": "Tyler Goodson",
       "value": 2,
       "source": "dynastyprocess-open-data",
       "id": "8207"
     },
     {
-      "name": "Tyler Conklin",
+      "name": "Noah Whittington",
       "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "5133"
+      "id": "13437"
     },
     {
-      "name": "Miles Sanders",
-      "value": 1,
+      "name": "John Michael Gyllenborg",
+      "value": 2,
       "source": "dynastyprocess-open-data",
-      "id": "6151"
-    },
-    {
-      "name": "Salvon Ahmed",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6918"
-    },
-    {
-      "name": "Damien Martinez",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "12462"
-    },
-    {
-      "name": "Marquez Valdes-Scantling",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5086"
-    },
-    {
-      "name": "Sterling Shepard",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "3200"
-    },
-    {
-      "name": "Desmond Reid",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "13327"
-    },
-    {
-      "name": "Michael Carter",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7607"
-    },
-    {
-      "name": "Ty Chandler",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8230"
-    },
-    {
-      "name": "Harrison Bryant",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6850"
-    },
-    {
-      "name": "DeeJay Dallas",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6931"
-    },
-    {
-      "name": "Zamir White",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8139"
-    },
-    {
-      "name": "Zack Moss",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6845"
-    },
-    {
-      "name": "Alexander Mattison",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5987"
+      "id": "13342"
     },
     {
       "name": "Kylen Granson",
-      "value": 1,
+      "value": 2,
       "source": "dynastyprocess-open-data",
       "id": "7602"
     },
     {
-      "name": "Arian Smith",
+      "name": "Theo Wease Jr.",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12539"
+      "id": "12860"
     },
     {
-      "name": "Tim Patrick",
+      "name": "Antonio Gibson",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "4351"
+      "id": "6945"
     },
     {
-      "name": "Caleb Lohner",
+      "name": "Carsen Ryan",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12735"
+      "id": "13580"
     },
     {
-      "name": "Case Keenum",
+      "name": "Daniel Bellinger",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "1737"
-    },
-    {
-      "name": "Ameer Abdullah",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "2359"
-    },
-    {
-      "name": "Stone Smartt",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8583"
-    },
-    {
-      "name": "Brevin Jordan",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7568"
-    },
-    {
-      "name": "Drew Sample",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6001"
-    },
-    {
-      "name": "Hassan Haskins",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8123"
-    },
-    {
-      "name": "Cam Akers",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6938"
-    },
-    {
-      "name": "Durham Smythe",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5008"
-    },
-    {
-      "name": "Taysom Hill",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4381"
-    },
-    {
-      "name": "Sean Clifford",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "10983"
-    },
-    {
-      "name": "Mo Alie-Cox",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4054"
-    },
-    {
-      "name": "RJ Maryland",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "13430"
-    },
-    {
-      "name": "Zay Jones",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4080"
-    },
-    {
-      "name": "A.J. Dillon",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6828"
-    },
-    {
-      "name": "Jackson Hawes",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "12658"
-    },
-    {
-      "name": "Julian Hill",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11371"
-    },
-    {
-      "name": "Will Dissly",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5010"
-    },
-    {
-      "name": "Kenny McIntosh",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "10216"
-    },
-    {
-      "name": "Sincere McCormick",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8220"
-    },
-    {
-      "name": "Luke Farrell",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7842"
-    },
-    {
-      "name": "Charlie Woerner",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7075"
-    },
-    {
-      "name": "Jamari Thrash",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11633"
-    },
-    {
-      "name": "Tip Reiman",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11716"
-    },
-    {
-      "name": "Jonathan Mingo",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "10225"
-    },
-    {
-      "name": "Dare Ogunbowale",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4718"
-    },
-    {
-      "name": "John Bates",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7716"
-    },
-    {
-      "name": "David Moore",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4274"
+      "id": "8225"
     },
     {
       "name": "Pierre Strong Jr.",
@@ -3220,10 +2975,160 @@
       "id": "8116"
     },
     {
-      "name": "Moliki Matavao",
+      "name": "Julius Chestnut",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12480"
+      "id": "8254"
+    },
+    {
+      "name": "Rasheen Ali",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "11570"
+    },
+    {
+      "name": "Josh Oliver",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "5973"
+    },
+    {
+      "name": "Jeremy Ruckert",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8145"
+    },
+    {
+      "name": "Mitch Tinsley",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "11068"
+    },
+    {
+      "name": "Phil Mafah",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "12738"
+    },
+    {
+      "name": "Will Kacmarek",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "13434"
+    },
+    {
+      "name": "Jelani Woods",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8219"
+    },
+    {
+      "name": "Tyler Conklin",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "5133"
+    },
+    {
+      "name": "Elijah Moore",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7596"
+    },
+    {
+      "name": "Damien Martinez",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "12462"
+    },
+    {
+      "name": "Brock Wright",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7891"
+    },
+    {
+      "name": "Dyami Brown",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7587"
+    },
+    {
+      "name": "Hassan Haskins",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8123"
+    },
+    {
+      "name": "Tanner Hudson",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "5409"
+    },
+    {
+      "name": "Laquon Treadwell",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "3155"
+    },
+    {
+      "name": "Miles Sanders",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6151"
+    },
+    {
+      "name": "Andrew Armstrong",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "12863"
+    },
+    {
+      "name": "Luke Farrell",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7842"
+    },
+    {
+      "name": "Zamir White",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8139"
+    },
+    {
+      "name": "Raheem Mostert",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "2749"
+    },
+    {
+      "name": "Stone Smartt",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8583"
+    },
+    {
+      "name": "Cam Akers",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6938"
+    },
+    {
+      "name": "Patrick Taylor Jr.",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6963"
+    },
+    {
+      "name": "Kene Nwangwu",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7720"
+    },
+    {
+      "name": "Alexander Mattison",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "5987"
     },
     {
       "name": "Lucas Krull",
@@ -3232,22 +3137,34 @@
       "id": "8249"
     },
     {
-      "name": "Jaheim Bell",
+      "name": "Mo Alie-Cox",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "11605"
+      "id": "4054"
     },
     {
-      "name": "Johnny Wilson",
+      "name": "Zack Moss",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "11636"
+      "id": "6845"
     },
     {
-      "name": "Will Mallory",
+      "name": "Moliki Matavao",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "10220"
+      "id": "12480"
+    },
+    {
+      "name": "Ronnie Rivers",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8195"
+    },
+    {
+      "name": "Ty Chandler",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8230"
     },
     {
       "name": "Drew Ogletree",
@@ -3256,22 +3173,28 @@
       "id": "8489"
     },
     {
-      "name": "Johnny Mundt",
+      "name": "Payne Durham",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "4314"
+      "id": "10227"
     },
     {
-      "name": "Jake Briningstool",
+      "name": "Tip Reiman",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12817"
+      "id": "11716"
     },
     {
-      "name": "Tyler Scott",
+      "name": "Seydou Traore",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "9490"
+      "id": "13429"
+    },
+    {
+      "name": "Caleb Lohner",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "12735"
     },
     {
       "name": "Eric Gray",
@@ -3280,28 +3203,10 @@
       "id": "10223"
     },
     {
-      "name": "Payne Durham",
+      "name": "Riley Nowakowski",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "10227"
-    },
-    {
-      "name": "Evan Hull",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "9220"
-    },
-    {
-      "name": "Luke Lachey",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "12725"
-    },
-    {
-      "name": "Dominic Lovett",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "12732"
+      "id": "NA"
     },
     {
       "name": "Craig Reynolds",
@@ -3310,22 +3215,76 @@
       "id": "6659"
     },
     {
-      "name": "Jalin Conyers",
+      "name": "Kenny McIntosh",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12866"
+      "id": "10216"
     },
     {
-      "name": "Gus Edwards",
+      "name": "Durham Smythe",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "5248"
+      "id": "5008"
     },
     {
-      "name": "Gavin Bartholomew",
+      "name": "Will Mallory",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "12700"
+      "id": "10220"
+    },
+    {
+      "name": "Dare Ogunbowale",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "4718"
+    },
+    {
+      "name": "Jackson Hawes",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "12658"
+    },
+    {
+      "name": "Drew Sample",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6001"
+    },
+    {
+      "name": "Lew Nichols III",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "9510"
+    },
+    {
+      "name": "Keaontay Ingram",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "8221"
+    },
+    {
+      "name": "Johnny Mundt",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "4314"
+    },
+    {
+      "name": "Salvon Ahmed",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6918"
+    },
+    {
+      "name": "Charlie Woerner",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "7075"
+    },
+    {
+      "name": "Travis Homer",
+      "value": 1,
+      "source": "dynastyprocess-open-data",
+      "id": "6012"
     },
     {
       "name": "Eric Saubert",
@@ -3334,46 +3293,34 @@
       "id": "4189"
     },
     {
-      "name": "Tylan Wallace",
+      "name": "John Bates",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "7595"
+      "id": "7716"
     },
     {
-      "name": "Ben Skowronek",
+      "name": "Deneric Prince",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "7757"
+      "id": "10870"
     },
     {
-      "name": "Trey Sermon",
+      "name": "Julian Hill",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "7593"
+      "id": "11371"
     },
     {
-      "name": "Charlie Jones",
+      "name": "Evan Hull",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "10228"
+      "id": "9220"
     },
     {
-      "name": "Scotty Miller",
+      "name": "Sincere McCormick",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "6290"
-    },
-    {
-      "name": "Jaret Patterson",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "7537"
-    },
-    {
-      "name": "Derius Davis",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "10234"
+      "id": "8220"
     },
     {
       "name": "Marcus Yarns",
@@ -3382,16 +3329,10 @@
       "id": "12546"
     },
     {
-      "name": "Carson Steele",
+      "name": "Gus Edwards",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "11582"
-    },
-    {
-      "name": "Justin Watson",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5374"
+      "id": "5248"
     },
     {
       "name": "Jack Stoll",
@@ -3400,16 +3341,10 @@
       "id": "7946"
     },
     {
-      "name": "Devin Culp",
+      "name": "Carson Steele",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "11820"
-    },
-    {
-      "name": "Gerald Everett",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "4089"
+      "id": "11582"
     },
     {
       "name": "James Mitchell",
@@ -3418,10 +3353,10 @@
       "id": "8170"
     },
     {
-      "name": "K.J. Osborn",
+      "name": "Kendall Milton",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "7066"
+      "id": "11649"
     },
     {
       "name": "Connor Heyward",
@@ -3430,34 +3365,10 @@
       "id": "8181"
     },
     {
-      "name": "Quintin Morris",
+      "name": "Trey Sermon",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "7536"
-    },
-    {
-      "name": "Bub Means",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11748"
-    },
-    {
-      "name": "Devin Duvernay",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6847"
-    },
-    {
-      "name": "Braxton Berrios",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "5121"
-    },
-    {
-      "name": "Cody Schrader",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11644"
+      "id": "7593"
     },
     {
       "name": "Ian Thomas",
@@ -3478,22 +3389,10 @@
       "id": "8227"
     },
     {
-      "name": "Irv Smith Jr.",
+      "name": "Darrynton Evans",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "6126"
-    },
-    {
-      "name": "Keaontay Ingram",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8221"
-    },
-    {
-      "name": "Deneric Prince",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "10870"
+      "id": "7064"
     },
     {
       "name": "Cordarrelle Patterson",
@@ -3502,34 +3401,16 @@
       "id": "1535"
     },
     {
-      "name": "Velus Jones Jr.",
+      "name": "Blake Watson",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "8223"
+      "id": "11568"
     },
     {
-      "name": "Israel Abanikanda",
+      "name": "Cody Schrader",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "9227"
-    },
-    {
-      "name": "Kendall Milton",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11649"
-    },
-    {
-      "name": "Donald Parham Jr.",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "6074"
-    },
-    {
-      "name": "Xavier Gipson",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11306"
+      "id": "11644"
     },
     {
       "name": "Deuce Vaughn",
@@ -3538,28 +3419,16 @@
       "id": "9505"
     },
     {
-      "name": "Quez Watkins",
+      "name": "Keilan Robinson",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "6927"
+      "id": "11773"
     },
     {
-      "name": "Mecole Hardman Jr.",
+      "name": "Jaret Patterson",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "5917"
-    },
-    {
-      "name": "Blake Watson",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "11568"
-    },
-    {
-      "name": "Shane Zylstra",
-      "value": 1,
-      "source": "dynastyprocess-open-data",
-      "id": "8041"
+      "id": "7537"
     },
     {
       "name": "Frank Gore Jr.",
@@ -3568,64 +3437,22 @@
       "id": "11573"
     },
     {
-      "name": "Ronnie Rivers",
+      "name": "Gary Brightwell",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "8195"
+      "id": "7529"
     },
     {
-      "name": "Tejhaun Palmer",
+      "name": "Trayveon Williams",
       "value": 1,
       "source": "dynastyprocess-open-data",
-      "id": "11802"
+      "id": "6144"
     },
     {
-      "name": "Julius Chestnut",
+      "name": "Jashaun Corbin",
       "value": 0,
       "source": "dynastyprocess-open-data",
-      "id": "8254"
-    },
-    {
-      "name": "Keilan Robinson",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "11773"
-    },
-    {
-      "name": "Kene Nwangwu",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "7720"
-    },
-    {
-      "name": "Jeff Wilson Jr.",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "5284"
-    },
-    {
-      "name": "D'Ernest Johnson",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "6694"
-    },
-    {
-      "name": "Travis Homer",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "6012"
-    },
-    {
-      "name": "Darrynton Evans",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "7064"
-    },
-    {
-      "name": "Chase Edmonds",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "5000"
+      "id": "8194"
     },
     {
       "name": "Nyheim Miller-Hines",
@@ -3634,10 +3461,34 @@
       "id": "5347"
     },
     {
+      "name": "Jermar Jefferson",
+      "value": 0,
+      "source": "dynastyprocess-open-data",
+      "id": "7599"
+    },
+    {
+      "name": "Israel Abanikanda",
+      "value": 0,
+      "source": "dynastyprocess-open-data",
+      "id": "9227"
+    },
+    {
       "name": "Michael Wiley",
       "value": 0,
       "source": "dynastyprocess-open-data",
       "id": "11943"
+    },
+    {
+      "name": "D'Ernest Johnson",
+      "value": 0,
+      "source": "dynastyprocess-open-data",
+      "id": "6694"
+    },
+    {
+      "name": "Jeff Wilson Jr.",
+      "value": 0,
+      "source": "dynastyprocess-open-data",
+      "id": "5284"
     },
     {
       "name": "JaMycal Hasty",
@@ -3646,1319 +3497,1246 @@
       "id": "6996"
     },
     {
-      "name": "Gary Brightwell",
+      "name": "Chase Edmonds",
       "value": 0,
       "source": "dynastyprocess-open-data",
-      "id": "7529"
-    },
-    {
-      "name": "Trayveon Williams",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "6144"
-    },
-    {
-      "name": "Lew Nichols III",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "9510"
-    },
-    {
-      "name": "Jashaun Corbin",
-      "value": 0,
-      "source": "dynastyprocess-open-data",
-      "id": "8194"
+      "id": "5000"
     }
   ],
   "byId": {
-    "19": 11,
-    "96": 52,
-    "260": 2,
-    "421": 322,
+    "19": 3,
+    "96": 5,
+    "421": 185,
     "827": 2,
-    "829": 2,
-    "1166": 179,
-    "1339": 3,
-    "1373": 80,
-    "1426": 3,
-    "1466": 275,
-    "1479": 96,
+    "829": 3,
+    "1166": 103,
+    "1339": 2,
+    "1373": 56,
+    "1466": 290,
+    "1479": 98,
     "1535": 1,
-    "1737": 1,
-    "1837": 2,
-    "2133": 983,
+    "1737": 2,
+    "2133": 990,
     "2197": 2,
-    "2216": 985,
-    "2306": 14,
-    "2307": 21,
-    "2359": 1,
-    "2449": 448,
-    "2505": 6,
-    "2749": 2,
-    "3161": 3,
-    "3163": 1369,
-    "3198": 1273,
-    "3200": 1,
+    "2216": 1020,
+    "2306": 9,
+    "2307": 15,
+    "2359": 3,
+    "2449": 592,
+    "2505": 5,
+    "2749": 1,
+    "3155": 1,
+    "3161": 2,
+    "3163": 1013,
+    "3198": 1062,
     "3202": 2,
-    "3214": 201,
-    "3257": 42,
-    "3271": 7,
-    "3286": 14,
-    "3294": 1815,
-    "3321": 147,
-    "3634": 4,
+    "3214": 117,
+    "3257": 46,
+    "3269": 2,
+    "3271": 4,
+    "3286": 8,
+    "3294": 1217,
+    "3321": 168,
+    "3634": 8,
     "3976": 2,
-    "4017": 21,
+    "4017": 31,
     "4018": 2,
-    "4033": 14,
-    "4034": 4516,
-    "4035": 22,
-    "4037": 197,
+    "4033": 27,
+    "4034": 5140,
+    "4035": 47,
+    "4037": 250,
     "4039": 13,
-    "4046": 4350,
+    "4046": 3804,
     "4054": 1,
-    "4066": 16,
-    "4080": 1,
-    "4089": 1,
+    "4066": 12,
     "4098": 3,
-    "4137": 13,
-    "4144": 3,
-    "4147": 42,
-    "4177": 15,
+    "4137": 10,
+    "4144": 2,
+    "4147": 32,
+    "4177": 16,
+    "4179": 2,
     "4189": 1,
-    "4199": 145,
-    "4217": 1740,
+    "4199": 199,
+    "4217": 1306,
     "4219": 2,
-    "4274": 1,
     "4314": 1,
-    "4351": 1,
-    "4381": 1,
-    "4454": 18,
-    "4464": 2,
-    "4663": 11,
+    "4351": 2,
+    "4454": 66,
+    "4663": 4,
     "4718": 1,
-    "4866": 2323,
-    "4881": 3950,
-    "4892": 438,
-    "4943": 387,
-    "4950": 15,
-    "4972": 5,
-    "4981": 28,
-    "4983": 2247,
-    "4984": 6846,
-    "4993": 47,
+    "4866": 2164,
+    "4881": 3769,
+    "4892": 304,
+    "4943": 313,
+    "4950": 19,
+    "4972": 6,
+    "4981": 16,
+    "4983": 2232,
+    "4984": 6671,
+    "4993": 28,
     "4995": 1,
     "5000": 0,
-    "5001": 104,
+    "5001": 77,
     "5008": 1,
-    "5010": 1,
-    "5012": 157,
-    "5022": 369,
-    "5045": 336,
-    "5086": 1,
-    "5121": 1,
+    "5012": 116,
+    "5022": 253,
+    "5045": 246,
     "5127": 2,
-    "5133": 2,
+    "5133": 1,
     "5248": 1,
     "5284": 0,
     "5347": 0,
-    "5374": 1,
-    "5409": 2,
-    "5844": 773,
-    "5846": 1810,
-    "5848": 10,
-    "5849": 131,
-    "5850": 645,
-    "5854": 34,
-    "5857": 4,
-    "5859": 2796,
-    "5870": 74,
-    "5872": 249,
-    "5892": 269,
-    "5906": 3,
-    "5917": 1,
+    "5409": 1,
+    "5844": 701,
+    "5846": 1785,
+    "5848": 8,
+    "5849": 83,
+    "5850": 721,
+    "5854": 20,
+    "5857": 7,
+    "5859": 3086,
+    "5870": 98,
+    "5872": 354,
+    "5892": 320,
+    "5906": 6,
     "5927": 630,
-    "5947": 550,
-    "5967": 454,
+    "5938": 2,
+    "5947": 519,
+    "5967": 574,
     "5970": 2,
-    "5973": 2,
+    "5973": 1,
     "5985": 2,
     "5987": 1,
-    "5995": 11,
+    "5995": 20,
     "6001": 1,
-    "6011": 7,
-    "6012": 0,
-    "6039": 4,
-    "6074": 1,
-    "6111": 2,
-    "6126": 1,
+    "6011": 3,
+    "6012": 1,
+    "6039": 11,
     "6130": 7,
     "6136": 2,
-    "6144": 0,
-    "6149": 9,
+    "6144": 1,
+    "6149": 11,
     "6151": 1,
-    "6271": 4,
-    "6290": 1,
+    "6271": 2,
     "6427": 2,
     "6659": 1,
     "6694": 0,
-    "6768": 27,
-    "6770": 4538,
-    "6783": 58,
-    "6786": 9184,
-    "6790": 2269,
-    "6794": 8619,
-    "6797": 897,
-    "6801": 4140,
-    "6803": 136,
-    "6804": 2564,
-    "6806": 64,
-    "6813": 5794,
-    "6819": 920,
+    "6768": 12,
+    "6770": 4319,
+    "6783": 92,
+    "6786": 9162,
+    "6790": 2216,
+    "6794": 8783,
+    "6797": 864,
+    "6801": 4150,
+    "6803": 137,
+    "6804": 2594,
+    "6806": 45,
+    "6813": 6101,
+    "6819": 866,
     "6820": 1,
-    "6826": 9,
-    "6828": 1,
+    "6826": 11,
+    "6828": 2,
     "6845": 1,
-    "6847": 1,
-    "6850": 1,
-    "6853": 2,
-    "6865": 44,
+    "6847": 2,
+    "6850": 2,
+    "6865": 50,
     "6869": 2,
-    "6904": 2668,
+    "6904": 2423,
     "6918": 1,
-    "6927": 1,
-    "6931": 1,
+    "6931": 2,
     "6938": 1,
-    "6945": 2,
+    "6945": 1,
+    "6963": 1,
     "6996": 0,
-    "7002": 278,
-    "7021": 267,
-    "7049": 33,
-    "7064": 0,
-    "7066": 1,
+    "7002": 202,
+    "7021": 303,
+    "7039": 4,
+    "7049": 50,
+    "7064": 1,
     "7075": 1,
-    "7083": 20,
-    "7090": 22,
-    "7496": 3,
-    "7523": 3479,
-    "7525": 4712,
-    "7526": 2980,
-    "7527": 151,
-    "7528": 6,
-    "7529": 0,
+    "7083": 3,
+    "7090": 36,
+    "7523": 3190,
+    "7525": 4835,
+    "7526": 2783,
+    "7527": 93,
+    "7528": 3,
+    "7529": 1,
     "7535": 2,
-    "7536": 1,
+    "7536": 2,
     "7537": 1,
     "7538": 2,
-    "7543": 1798,
-    "7547": 9270,
-    "7553": 2269,
+    "7543": 1889,
+    "7547": 9249,
+    "7553": 1836,
     "7561": 2,
-    "7562": 5,
-    "7564": 10018,
-    "7567": 196,
-    "7568": 1,
-    "7569": 5620,
-    "7571": 95,
-    "7583": 2,
+    "7562": 3,
+    "7564": 9994,
+    "7567": 198,
+    "7568": 2,
+    "7569": 5753,
+    "7571": 75,
+    "7583": 3,
     "7585": 3,
-    "7587": 4,
-    "7588": 2987,
-    "7591": 14,
+    "7587": 1,
+    "7588": 3243,
+    "7591": 10,
     "7593": 1,
-    "7594": 1836,
-    "7595": 1,
-    "7596": 2,
-    "7600": 126,
-    "7602": 1,
-    "7607": 1,
+    "7594": 1875,
+    "7595": 2,
+    "7596": 1,
+    "7599": 0,
+    "7600": 158,
+    "7602": 2,
+    "7607": 2,
     "7608": 2,
     "7610": 3,
-    "7611": 527,
-    "7670": 3,
-    "7694": 4,
+    "7611": 563,
+    "7670": 2,
+    "7694": 21,
     "7716": 1,
-    "7720": 0,
-    "7757": 1,
-    "7828": 4,
+    "7720": 1,
+    "7757": 2,
+    "7828": 3,
     "7842": 1,
-    "7891": 2,
+    "7891": 1,
     "7946": 1,
-    "8041": 1,
-    "8110": 190,
-    "8111": 33,
-    "8112": 7433,
+    "8110": 221,
+    "8111": 46,
+    "8112": 7295,
     "8116": 1,
-    "8117": 6,
-    "8119": 4,
-    "8121": 393,
-    "8122": 14,
+    "8117": 5,
+    "8119": 12,
+    "8121": 446,
+    "8122": 18,
     "8123": 1,
-    "8125": 14,
-    "8126": 533,
-    "8127": 7,
+    "8125": 5,
+    "8126": 345,
+    "8127": 9,
     "8129": 3,
-    "8130": 6059,
-    "8131": 2764,
-    "8132": 191,
-    "8134": 417,
-    "8135": 19,
-    "8136": 129,
-    "8137": 4570,
+    "8130": 5794,
+    "8131": 2966,
+    "8132": 270,
+    "8134": 499,
+    "8135": 28,
+    "8136": 176,
+    "8137": 4756,
     "8138": 7646,
     "8139": 1,
     "8142": 1045,
-    "8143": 7,
-    "8144": 6814,
-    "8145": 2,
-    "8146": 5988,
+    "8143": 2,
+    "8144": 6410,
+    "8145": 1,
+    "8146": 5821,
     "8147": 4,
-    "8148": 3343,
-    "8150": 2849,
-    "8151": 8439,
-    "8154": 85,
-    "8155": 5753,
+    "8148": 3036,
+    "8150": 2687,
+    "8151": 8243,
+    "8154": 88,
+    "8155": 5116,
     "8160": 2,
-    "8161": 213,
+    "8161": 196,
     "8162": 2,
-    "8167": 4812,
-    "8168": 2,
+    "8167": 5068,
     "8170": 1,
-    "8172": 82,
+    "8172": 57,
     "8177": 2,
-    "8180": 39,
+    "8180": 29,
     "8181": 1,
-    "8183": 3504,
-    "8188": 33,
+    "8183": 3281,
+    "8188": 31,
     "8194": 0,
     "8195": 1,
-    "8204": 2,
-    "8205": 7,
+    "8204": 4,
+    "8205": 11,
     "8207": 2,
     "8208": 2,
-    "8210": 469,
-    "8219": 2,
+    "8210": 418,
+    "8219": 1,
     "8220": 1,
     "8221": 1,
-    "8223": 1,
-    "8225": 2,
+    "8225": 1,
     "8227": 1,
-    "8228": 1504,
+    "8228": 1565,
     "8230": 1,
     "8249": 1,
-    "8254": 0,
-    "8408": 202,
+    "8254": 1,
+    "8408": 204,
     "8489": 1,
     "8583": 1,
     "8676": 202,
-    "8698": 3,
-    "8800": 6,
-    "8917": 3,
+    "8698": 4,
+    "8800": 10,
+    "8917": 2,
     "9220": 1,
-    "9221": 9380,
-    "9224": 2674,
-    "9225": 79,
-    "9226": 5237,
-    "9227": 1,
-    "9228": 653,
-    "9229": 376,
-    "9230": 5,
-    "9479": 80,
-    "9480": 870,
+    "9221": 9336,
+    "9224": 2576,
+    "9225": 81,
+    "9226": 5116,
+    "9227": 0,
+    "9228": 676,
+    "9229": 621,
+    "9230": 3,
+    "9479": 137,
+    "9480": 614,
     "9481": 2,
-    "9482": 238,
-    "9484": 2829,
-    "9486": 109,
-    "9487": 5287,
-    "9488": 10256,
-    "9490": 1,
-    "9493": 8439,
-    "9494": 13,
-    "9497": 2,
-    "9500": 1435,
-    "9501": 84,
-    "9502": 673,
-    "9504": 102,
+    "9482": 389,
+    "9484": 1660,
+    "9486": 129,
+    "9487": 5312,
+    "9488": 10208,
+    "9493": 8559,
+    "9494": 15,
+    "9500": 1369,
+    "9501": 87,
+    "9502": 621,
+    "9504": 99,
     "9505": 1,
-    "9506": 8,
-    "9508": 41,
+    "9506": 14,
+    "9508": 78,
     "9509": 9580,
-    "9510": 0,
-    "9511": 36,
-    "9753": 960,
-    "9754": 369,
-    "9756": 1006,
-    "9757": 7,
-    "9758": 3328,
-    "9997": 5541,
+    "9510": 1,
+    "9511": 51,
+    "9753": 1082,
+    "9754": 288,
+    "9756": 1100,
+    "9757": 5,
+    "9758": 2897,
+    "9997": 5103,
     "9999": 2,
     "10212": 2,
-    "10213": 211,
-    "10214": 3,
+    "10213": 354,
+    "10214": 2,
     "10216": 1,
-    "10218": 18,
-    "10219": 169,
+    "10218": 61,
+    "10219": 160,
     "10220": 1,
-    "10222": 253,
+    "10222": 273,
     "10223": 1,
-    "10225": 1,
-    "10226": 9,
+    "10225": 2,
+    "10226": 6,
     "10227": 1,
-    "10228": 1,
-    "10229": 2295,
+    "10229": 2389,
     "10231": 2,
-    "10232": 1452,
-    "10234": 1,
-    "10235": 6,
-    "10236": 2412,
-    "10444": 4,
+    "10232": 1375,
+    "10235": 8,
+    "10236": 2263,
+    "10444": 2,
     "10857": 2,
-    "10859": 3796,
+    "10859": 3831,
     "10866": 2,
     "10867": 3,
     "10870": 1,
     "10871": 2,
-    "10983": 1,
-    "11199": 4,
-    "11256": 23,
-    "11292": 3,
-    "11306": 1,
+    "11034": 2,
+    "11068": 1,
+    "11157": 6,
+    "11168": 3,
+    "11199": 3,
+    "11201": 2,
+    "11237": 2,
+    "11256": 17,
+    "11292": 10,
     "11370": 7,
     "11371": 1,
-    "11435": 14,
+    "11435": 36,
     "11439": 3,
-    "11557": 65,
-    "11559": 262,
-    "11560": 4179,
-    "11562": 6,
-    "11563": 905,
-    "11564": 5438,
-    "11565": 356,
-    "11566": 3359,
+    "11557": 36,
+    "11559": 249,
+    "11560": 4150,
+    "11562": 4,
+    "11563": 880,
+    "11564": 5164,
+    "11565": 239,
+    "11566": 3258,
     "11568": 1,
-    "11569": 5,
-    "11570": 2,
-    "11571": 7,
+    "11569": 2,
+    "11570": 1,
+    "11571": 11,
     "11573": 1,
     "11574": 3,
-    "11575": 23,
-    "11576": 645,
-    "11577": 20,
-    "11579": 5,
-    "11581": 32,
+    "11575": 61,
+    "11576": 653,
+    "11577": 25,
+    "11579": 7,
+    "11581": 42,
     "11582": 1,
-    "11583": 578,
-    "11584": 4835,
-    "11586": 1789,
+    "11583": 636,
+    "11584": 4591,
+    "11586": 2516,
     "11588": 2,
-    "11589": 6,
+    "11589": 5,
     "11592": 3,
     "11593": 3,
     "11595": 2,
-    "11596": 6,
-    "11597": 8,
+    "11596": 3,
+    "11597": 10,
     "11599": 2,
     "11600": 3,
-    "11603": 161,
-    "11604": 6188,
-    "11605": 1,
+    "11603": 184,
+    "11604": 6159,
     "11608": 3,
-    "11610": 192,
+    "11610": 318,
     "11616": 3,
-    "11617": 2,
-    "11618": 72,
-    "11620": 3922,
-    "11623": 8,
-    "11624": 405,
-    "11625": 621,
-    "11626": 5,
-    "11627": 27,
-    "11628": 1186,
-    "11629": 8,
-    "11630": 24,
-    "11631": 1175,
-    "11632": 8243,
-    "11633": 1,
-    "11635": 2606,
-    "11636": 1,
-    "11637": 113,
-    "11638": 202,
-    "11643": 18,
+    "11618": 76,
+    "11620": 4160,
+    "11623": 4,
+    "11624": 448,
+    "11625": 681,
+    "11626": 6,
+    "11627": 31,
+    "11628": 1229,
+    "11629": 12,
+    "11630": 33,
+    "11631": 1200,
+    "11632": 8204,
+    "11635": 3022,
+    "11637": 161,
+    "11638": 288,
+    "11643": 26,
     "11644": 1,
-    "11646": 1789,
-    "11647": 66,
+    "11646": 1610,
+    "11647": 91,
     "11649": 1,
-    "11650": 5,
-    "11651": 5,
-    "11655": 80,
+    "11650": 3,
+    "11651": 3,
+    "11655": 94,
     "11716": 1,
-    "11729": 14,
-    "11748": 1,
-    "11773": 0,
-    "11783": 238,
-    "11802": 1,
-    "11820": 1,
-    "11834": 68,
+    "11729": 23,
+    "11762": 3,
+    "11773": 1,
+    "11783": 235,
+    "11834": 89,
     "11943": 0,
-    "12048": 5,
-    "12455": 6,
-    "12457": 6,
+    "12048": 6,
+    "12455": 7,
+    "12457": 2,
     "12462": 1,
-    "12467": 9,
-    "12469": 166,
-    "12470": 4,
-    "12471": 4,
-    "12472": 6,
+    "12467": 16,
+    "12469": 185,
+    "12470": 5,
+    "12471": 5,
+    "12472": 23,
     "12473": 3,
-    "12474": 210,
-    "12476": 10,
+    "12474": 209,
+    "12476": 3,
     "12477": 2,
     "12480": 1,
-    "12481": 1167,
-    "12482": 18,
-    "12483": 57,
-    "12484": 638,
-    "12485": 35,
+    "12481": 1303,
+    "12482": 17,
+    "12483": 75,
+    "12484": 688,
+    "12485": 40,
     "12486": 3,
-    "12487": 680,
-    "12489": 363,
-    "12490": 4559,
-    "12491": 3,
-    "12492": 405,
-    "12493": 326,
+    "12487": 638,
+    "12489": 425,
+    "12490": 4329,
+    "12491": 6,
+    "12492": 676,
+    "12493": 283,
     "12494": 6,
-    "12495": 387,
-    "12496": 4,
-    "12497": 26,
-    "12498": 78,
-    "12499": 51,
-    "12500": 6,
-    "12501": 5412,
-    "12502": 123,
-    "12503": 9,
-    "12504": 86,
+    "12495": 348,
+    "12496": 6,
+    "12497": 20,
+    "12498": 67,
+    "12499": 85,
+    "12500": 4,
+    "12501": 6486,
+    "12502": 122,
+    "12503": 3,
+    "12504": 81,
     "12505": 10,
-    "12506": 2897,
-    "12507": 3036,
-    "12508": 985,
-    "12509": 242,
-    "12510": 19,
-    "12511": 5,
-    "12512": 2149,
-    "12514": 4006,
-    "12517": 4723,
-    "12518": 3152,
-    "12519": 5502,
-    "12520": 2,
-    "12521": 15,
-    "12522": 559,
-    "12523": 2,
-    "12524": 67,
-    "12526": 6261,
-    "12527": 7864,
-    "12529": 1020,
-    "12530": 273,
+    "12506": 3072,
+    "12507": 3804,
+    "12508": 726,
+    "12509": 329,
+    "12510": 15,
+    "12511": 2,
+    "12512": 2317,
+    "12514": 4035,
+    "12517": 4102,
+    "12518": 3281,
+    "12519": 5128,
+    "12520": 3,
+    "12521": 10,
+    "12522": 895,
+    "12524": 126,
+    "12526": 6563,
+    "12527": 7610,
+    "12529": 1095,
+    "12530": 232,
     "12531": 12,
-    "12533": 322,
-    "12534": 840,
-    "12535": 67,
-    "12536": 152,
+    "12533": 348,
+    "12534": 779,
+    "12535": 143,
+    "12536": 118,
     "12538": 2,
-    "12539": 1,
-    "12540": 97,
-    "12541": 4,
+    "12540": 79,
     "12542": 7,
-    "12543": 4,
-    "12544": 4,
-    "12545": 692,
+    "12543": 3,
+    "12544": 3,
+    "12545": 559,
     "12546": 1,
-    "12547": 45,
-    "12634": 12,
-    "12641": 5,
+    "12547": 46,
+    "12634": 7,
+    "12641": 3,
     "12658": 1,
-    "12670": 5,
-    "12700": 1,
+    "12670": 4,
     "12715": 3,
-    "12718": 135,
-    "12725": 1,
-    "12732": 1,
+    "12718": 142,
     "12735": 1,
-    "12738": 2,
-    "12817": 1,
-    "12866": 1,
-    "12969": 8,
-    "13150": 3,
-    "13264": 10,
-    "13268": 42,
-    "13269": 1401,
-    "13272": 36,
+    "12738": 1,
+    "12860": 1,
+    "12863": 1,
+    "12939": 2,
+    "12969": 7,
+    "13075": 3,
+    "13150": 7,
+    "13200": 10,
+    "13264": 13,
+    "13268": 34,
+    "13269": 1282,
+    "13272": 33,
     "13273": 10,
-    "13274": 601,
-    "13275": 190,
-    "13276": 1667,
+    "13274": 781,
+    "13275": 204,
+    "13276": 1369,
     "13277": 3,
     "13278": 87,
-    "13279": 5876,
-    "13281": 3630,
-    "13282": 5,
-    "13285": 547,
-    "13286": 1500,
-    "13287": 7864,
-    "13288": 102,
-    "13289": 20,
-    "13293": 410,
-    "13294": 2406,
-    "13296": 864,
+    "13279": 5528,
+    "13281": 3423,
+    "13282": 9,
+    "13285": 438,
+    "13286": 1121,
+    "13287": 7827,
+    "13288": 101,
+    "13289": 23,
+    "13293": 249,
+    "13294": 2457,
+    "13295": 2,
+    "13296": 743,
     "13297": 3,
-    "13298": 3335,
-    "13299": 10,
-    "13301": 1194,
-    "13302": 21,
-    "13303": 18,
-    "13305": 300,
-    "13306": 12,
-    "13307": 25,
-    "13311": 608,
+    "13298": 3455,
+    "13299": 31,
+    "13301": 1057,
+    "13302": 64,
+    "13303": 15,
+    "13305": 315,
+    "13306": 9,
+    "13307": 32,
+    "13308": 2,
+    "13311": 572,
     "13315": 2,
-    "13316": 4,
-    "13317": 290,
-    "13319": 144,
-    "13320": 70,
-    "13322": 26,
-    "13327": 1,
-    "13329": 5,
-    "13330": 1554,
-    "13331": 2,
-    "13333": 4,
-    "13335": 19,
-    "13337": 616,
-    "13338": 49,
+    "13317": 314,
+    "13319": 94,
+    "13320": 66,
+    "13322": 23,
+    "13327": 2,
+    "13329": 3,
+    "13330": 1483,
+    "13333": 5,
+    "13335": 25,
+    "13337": 836,
+    "13338": 38,
     "13342": 2,
-    "13345": 2226,
-    "13346": 2486,
-    "13347": 7,
-    "13348": 5,
-    "13349": 453,
-    "13353": 30,
-    "13380": 6,
-    "13392": 4,
-    "13394": 121,
-    "13400": 5,
+    "13345": 2700,
+    "13346": 2475,
+    "13347": 6,
+    "13348": 2,
+    "13349": 447,
+    "13350": 2,
+    "13353": 26,
+    "13380": 5,
+    "13394": 196,
+    "13400": 2,
     "13401": 2,
-    "13402": 45,
-    "13403": 2,
-    "13404": 4,
-    "13405": 8,
-    "13408": 8,
-    "13411": 10,
-    "13412": 3,
-    "13413": 81,
-    "13414": 270,
-    "13415": 15,
-    "13416": 3,
-    "13417": 1140,
+    "13402": 27,
+    "13403": 3,
+    "13404": 3,
+    "13405": 19,
+    "13408": 3,
+    "13411": 3,
+    "13413": 74,
+    "13414": 313,
+    "13415": 2,
+    "13416": 2,
+    "13417": 814,
     "13418": 2,
     "13419": 2,
-    "13420": 77,
-    "13421": 487,
-    "13422": 3,
-    "13423": 12,
-    "13424": 71,
-    "13425": 14,
-    "13429": 3,
-    "13430": 1,
-    "13434": 2,
-    "13435": 3,
-    "13477": 10,
-    "13533": 6,
+    "13420": 73,
+    "13421": 442,
+    "13423": 4,
+    "13424": 83,
+    "13425": 8,
+    "13429": 1,
+    "13434": 1,
+    "13435": 2,
+    "13437": 2,
+    "13477": 17,
+    "13491": 2,
+    "13533": 24,
     "13577": 2,
-    "13580": 2,
-    "13600": 4,
-    "13770": 5,
-    "NA": 2
+    "13580": 1,
+    "13600": 2,
+    "13670": 3,
+    "13770": 2,
+    "NA": 1
   },
   "byName": {
-    "jaxon smith njigba": 10256,
-    "ja marr chase": 10018,
+    "jaxon smith njigba": 10208,
+    "ja marr chase": 9994,
     "bijan robinson": 9580,
-    "jahmyr gibbs": 9380,
-    "amon ra st brown": 9270,
-    "ceedee lamb": 9184,
-    "justin jefferson": 8619,
-    "puka nacua": 8439,
-    "kenneth walker": 8439,
-    "malik nabers": 8243,
-    "ashton jeanty": 7864,
-    "jeremiyah love": 7864,
+    "jahmyr gibbs": 9336,
+    "amon ra st brown": 9249,
+    "ceedee lamb": 9162,
+    "justin jefferson": 8783,
+    "puka nacua": 8559,
+    "kenneth walker": 8243,
+    "malik nabers": 8204,
+    "jeremiyah love": 7827,
     "james cook": 7646,
-    "drake london": 7433,
-    "josh allen": 6846,
-    "chris olave": 6814,
-    "tetairoa mcmillan": 6261,
-    "brock bowers": 6188,
-    "trey mcbride": 6059,
-    "garrett wilson": 5988,
-    "carnell tate": 5876,
-    "jonathan taylor": 5794,
-    "breece hall": 5753,
-    "nico collins": 5620,
-    "zay flowers": 5541,
-    "luther burden": 5502,
-    "drake maye": 5438,
-    "matthew golden": 5412,
-    "parker washington": 5287,
-    "de von achane": 5237,
-    "bucky irving": 4835,
-    "christian watson": 4812,
-    "colston loveland": 4723,
-    "devonta smith": 4712,
-    "george pickens": 4570,
-    "bhayshul tuten": 4559,
-    "joe burrow": 4538,
-    "christian mccaffrey": 4516,
-    "patrick mahomes": 4350,
-    "caleb williams": 4179,
-    "tee higgins": 4140,
-    "emeka egbuka": 4006,
-    "lamar jackson": 3950,
-    "rome odunze": 3922,
-    "sam laporta": 3796,
-    "jordyn tyson": 3630,
-    "brock purdy": 3504,
-    "trevor lawrence": 3479,
-    "jayden daniels": 3359,
-    "jameson williams": 3343,
-    "kc concepcion": 3335,
-    "c j stroud": 3328,
-    "tyler warren": 3152,
-    "omarion hampton": 3036,
-    "javonte williams": 2987,
-    "jaylen waddle": 2980,
-    "harold fannin": 2897,
-    "kyren williams": 2849,
-    "tucker kraft": 2829,
-    "a j brown": 2796,
-    "isaiah likely": 2764,
-    "chase brown": 2674,
-    "jalen hurts": 2668,
-    "ladd mcconkey": 2606,
-    "jordan love": 2564,
-    "denzel boston": 2486,
-    "dalton kincaid": 2412,
-    "makai lemon": 2406,
-    "saquon barkley": 2323,
-    "rashee rice": 2295,
-    "d andre swift": 2269,
-    "kyle pitts": 2269,
-    "dj moore": 2247,
-    "jonah coleman": 2226,
-    "quinshon judkins": 2149,
-    "chuba hubbard": 1836,
-    "dak prescott": 1815,
-    "dk metcalf": 1810,
-    "travis etienne": 1798,
-    "blake corum": 1789,
-    "jalen coker": 1789,
-    "george kittle": 1740,
-    "omar cooper": 1667,
-    "kenyon sadiq": 1554,
-    "jaylen warren": 1504,
-    "jadarian price": 1500,
-    "michael wilson": 1452,
-    "josh downs": 1435,
-    "fernando mendoza": 1401,
-    "jared goff": 1369,
-    "derrick henry": 1273,
-    "antonio williams": 1194,
-    "marvin harrison": 1186,
-    "brian thomas": 1175,
-    "cam skattebo": 1167,
-    "de zhaun stribling": 1140,
+    "ashton jeanty": 7610,
+    "drake london": 7295,
+    "josh allen": 6671,
+    "tetairoa mcmillan": 6563,
+    "matthew golden": 6486,
+    "chris olave": 6410,
+    "brock bowers": 6159,
+    "jonathan taylor": 6101,
+    "garrett wilson": 5821,
+    "trey mcbride": 5794,
+    "nico collins": 5753,
+    "carnell tate": 5528,
+    "parker washington": 5312,
+    "drake maye": 5164,
+    "christian mccaffrey": 5140,
+    "luther burden": 5128,
+    "de von achane": 5116,
+    "breece hall": 5116,
+    "zay flowers": 5103,
+    "christian watson": 5068,
+    "devonta smith": 4835,
+    "george pickens": 4756,
+    "bucky irving": 4591,
+    "bhayshul tuten": 4329,
+    "joe burrow": 4319,
+    "rome odunze": 4160,
+    "tee higgins": 4150,
+    "caleb williams": 4150,
+    "colston loveland": 4102,
+    "emeka egbuka": 4035,
+    "sam laporta": 3831,
+    "omarion hampton": 3804,
+    "patrick mahomes": 3804,
+    "lamar jackson": 3769,
+    "kc concepcion": 3455,
+    "jordyn tyson": 3423,
+    "brock purdy": 3281,
+    "tyler warren": 3281,
+    "jayden daniels": 3258,
+    "javonte williams": 3243,
+    "trevor lawrence": 3190,
+    "a j brown": 3086,
+    "harold fannin": 3072,
+    "jameson williams": 3036,
+    "ladd mcconkey": 3022,
+    "isaiah likely": 2966,
+    "c j stroud": 2897,
+    "jaylen waddle": 2783,
+    "jonah coleman": 2700,
+    "kyren williams": 2687,
+    "jordan love": 2594,
+    "chase brown": 2576,
+    "blake corum": 2516,
+    "denzel boston": 2475,
+    "makai lemon": 2457,
+    "jalen hurts": 2423,
+    "rashee rice": 2389,
+    "quinshon judkins": 2317,
+    "dalton kincaid": 2263,
+    "dj moore": 2232,
+    "d andre swift": 2216,
+    "saquon barkley": 2164,
+    "travis etienne": 1889,
+    "chuba hubbard": 1875,
+    "kyle pitts": 1836,
+    "dk metcalf": 1785,
+    "tucker kraft": 1660,
+    "jalen coker": 1610,
+    "jaylen warren": 1565,
+    "kenyon sadiq": 1483,
+    "michael wilson": 1375,
+    "omar cooper": 1369,
+    "josh downs": 1369,
+    "george kittle": 1306,
+    "cam skattebo": 1303,
+    "fernando mendoza": 1282,
+    "marvin harrison": 1229,
+    "dak prescott": 1217,
+    "brian thomas": 1200,
+    "jadarian price": 1121,
+    "jordan addison": 1100,
+    "treveyon henderson": 1095,
+    "zach charbonnet": 1082,
+    "derrick henry": 1062,
+    "antonio williams": 1057,
     "alec pierce": 1045,
-    "treveyon henderson": 1020,
-    "jordan addison": 1006,
-    "jaxson dart": 985,
-    "mike evans": 985,
-    "davante adams": 983,
-    "zach charbonnet": 960,
-    "michael pittman": 920,
-    "bo nix": 905,
-    "justin herbert": 897,
-    "brenton strange": 870,
-    "caleb douglas": 864,
-    "kyle monangai": 840,
-    "t j hockenson": 773,
-    "tyler shough": 692,
-    "terrance ferguson": 680,
-    "tank dell": 673,
-    "bryce young": 653,
-    "josh jacobs": 645,
-    "braelon allen": 645,
-    "jayden higgins": 638,
+    "mike evans": 1020,
+    "jared goff": 1013,
+    "davante adams": 990,
+    "cam ward": 895,
+    "bo nix": 880,
+    "michael pittman": 866,
+    "justin herbert": 864,
+    "emmett johnson": 836,
+    "de zhaun stribling": 814,
+    "germie bernard": 781,
+    "kyle monangai": 779,
+    "caleb douglas": 743,
+    "jaxson dart": 726,
+    "josh jacobs": 721,
+    "t j hockenson": 701,
+    "jayden higgins": 688,
+    "adonai mitchell": 681,
+    "pat bryant": 676,
+    "bryce young": 676,
+    "braelon allen": 653,
+    "terrance ferguson": 638,
+    "jonathon brooks": 636,
     "terry mclaurin": 630,
-    "adonai mitchell": 621,
-    "emmett johnson": 616,
-    "chris bell": 608,
-    "germie bernard": 601,
-    "jonathon brooks": 578,
-    "cam ward": 559,
-    "jakobi meyers": 550,
-    "malachi fields": 547,
-    "wan dale robinson": 533,
-    "rhamondre stevenson": 527,
-    "eli raridon": 487,
-    "chig okonkwo": 469,
-    "tony pollard": 454,
-    "eli stowers": 453,
-    "stefon diggs": 448,
-    "baker mayfield": 438,
-    "khalil shakir": 417,
-    "ja kobi lane": 410,
-    "xavier worthy": 405,
-    "pat bryant": 405,
-    "romeo doubs": 393,
-    "ollie gordon": 387,
-    "sam darnold": 387,
-    "anthony richardson": 376,
-    "quentin johnston": 369,
-    "dallas goedert": 369,
-    "rj harvey": 363,
-    "j j mccarthy": 356,
-    "courtland sutton": 336,
-    "oronde gadsden": 326,
-    "jacory croskey merritt": 322,
-    "matthew stafford": 322,
-    "mike washington": 300,
-    "ted hurst": 290,
-    "juwan johnson": 278,
-    "travis kelce": 275,
-    "travis hunter": 273,
-    "kaelon black": 270,
-    "david montgomery": 269,
-    "rico dowdle": 267,
-    "michael penix": 262,
-    "jayden reed": 253,
-    "deebo samuel": 249,
-    "tre harris": 242,
-    "ryan flournoy": 238,
-    "michael mayer": 238,
-    "malik willis": 213,
-    "tre tucker": 211,
-    "woody marks": 210,
-    "jordan mason": 202,
-    "ricky pearsall": 202,
+    "tank dell": 621,
+    "anthony richardson": 621,
+    "brenton strange": 614,
+    "stefon diggs": 592,
+    "tony pollard": 574,
+    "chris bell": 572,
+    "rhamondre stevenson": 563,
+    "tyler shough": 559,
+    "jakobi meyers": 519,
+    "khalil shakir": 499,
+    "xavier worthy": 448,
+    "eli stowers": 447,
+    "romeo doubs": 446,
+    "eli raridon": 442,
+    "malachi fields": 438,
+    "rj harvey": 425,
+    "chig okonkwo": 418,
+    "michael mayer": 389,
+    "tre tucker": 354,
+    "deebo samuel": 354,
+    "ollie gordon": 348,
+    "jacory croskey merritt": 348,
+    "wan dale robinson": 345,
+    "tre harris": 329,
+    "david montgomery": 320,
+    "malik washington": 318,
+    "mike washington": 315,
+    "ted hurst": 314,
+    "kaelon black": 313,
+    "sam darnold": 313,
+    "baker mayfield": 304,
+    "rico dowdle": 303,
+    "travis kelce": 290,
+    "quentin johnston": 288,
+    "ricky pearsall": 288,
+    "oronde gadsden": 283,
+    "jayden reed": 273,
+    "tyler allgeier": 270,
+    "dallas goedert": 253,
+    "chris godwin": 250,
+    "ja kobi lane": 249,
+    "michael penix": 249,
+    "courtland sutton": 246,
+    "j j mccarthy": 239,
+    "ryan flournoy": 235,
+    "travis hunter": 232,
+    "jake ferguson": 221,
+    "woody marks": 209,
+    "ty simpson": 204,
+    "jordan mason": 204,
+    "juwan johnson": 202,
     "rashid shaheed": 202,
-    "hunter henry": 201,
-    "chris godwin": 197,
-    "kenny gainwell": 196,
-    "malik washington": 192,
-    "tyler allgeier": 191,
-    "ty simpson": 190,
-    "jake ferguson": 190,
-    "kirk cousins": 179,
-    "chris rodriguez": 169,
-    "dylan sampson": 166,
-    "aj barner": 161,
-    "mark andrews": 157,
-    "jaylin noel": 152,
-    "mac jones": 151,
-    "tyreek hill": 147,
-    "aaron jones": 145,
-    "oscar delp": 144,
-    "brandon aiyuk": 136,
-    "konata mumpfield": 135,
-    "kyler murray": 131,
-    "rachaad white": 129,
-    "pat freiermuth": 126,
-    "gunnar helm": 123,
-    "josh cameron": 121,
-    "keon coleman": 113,
-    "dontayvion wicks": 109,
-    "matt hibner": 107,
-    "dalton schultz": 104,
-    "nicholas singleton": 102,
-    "kayshon boutte": 102,
-    "chimere dike": 97,
-    "keenan allen": 96,
-    "rashod bateman": 95,
+    "aaron jones": 199,
+    "kenny gainwell": 198,
+    "malik willis": 196,
+    "josh cameron": 196,
+    "matthew stafford": 185,
+    "dylan sampson": 185,
+    "aj barner": 184,
+    "rachaad white": 176,
+    "tyreek hill": 168,
+    "keon coleman": 161,
+    "chris rodriguez": 160,
+    "pat freiermuth": 158,
+    "isaac teslaa": 143,
+    "konata mumpfield": 142,
+    "darnell washington": 137,
+    "brandon aiyuk": 137,
+    "dontayvion wicks": 129,
+    "shedeur sanders": 126,
+    "gunnar helm": 122,
+    "jaylin noel": 118,
+    "hunter henry": 117,
+    "mark andrews": 116,
+    "kirk cousins": 103,
+    "nicholas singleton": 101,
+    "kayshon boutte": 99,
+    "keenan allen": 98,
+    "daniel jones": 98,
+    "tyrone tracy": 94,
+    "oscar delp": 94,
+    "mac jones": 93,
+    "jerry jeudy": 92,
+    "kimani vidal": 91,
+    "devaughn vele": 89,
+    "brian robinson": 88,
     "max klare": 87,
-    "kaleb johnson": 86,
-    "brian robinson": 85,
-    "demario douglas": 84,
-    "greg dulcich": 82,
-    "cyrus allen": 81,
-    "geno smith": 80,
-    "tyrone tracy": 80,
-    "darnell washington": 80,
-    "tank bigsby": 79,
-    "mason taylor": 78,
-    "bryce lance": 77,
-    "daniel jones": 74,
-    "jalen mcmillan": 72,
-    "seth mcgowan": 71,
-    "zachariah branch": 70,
-    "devaughn vele": 68,
-    "shedeur sanders": 67,
-    "isaac teslaa": 67,
-    "kimani vidal": 66,
-    "joe milton": 65,
-    "j k dobbins": 64,
-    "jerry jeudy": 58,
-    "jack bech": 57,
-    "aaron rodgers": 52,
-    "elic ayomanor": 51,
-    "kevin coleman": 49,
-    "mike gesicki": 47,
-    "skyler bell": 45,
-    "kyle williams": 45,
-    "colby parkinson": 44,
-    "elijah sarratt": 42,
-    "samaje perine": 42,
-    "jacoby brissett": 42,
-    "tyjae spears": 41,
-    "jalen nailor": 39,
-    "carson beck": 36,
-    "keaton mitchell": 36,
-    "tez johnson": 35,
-    "drew lock": 34,
-    "jauan jennings": 33,
-    "cade otton": 33,
-    "tyquan thornton": 33,
-    "marshawn lloyd": 32,
-    "chris brazzell": 30,
-    "calvin ridley": 28,
-    "troy franklin": 27,
-    "tua tagovailoa": 27,
-    "tory horton": 26,
-    "sam roush": 26,
-    "marlin klein": 25,
-    "roman wilson": 24,
-    "tyson bagent": 23,
-    "ray davis": 23,
-    "darnell mooney": 22,
-    "alvin kamara": 22,
-    "adam randall": 21,
-    "deshaun watson": 21,
-    "marcus mariota": 21,
-    "tyler huntley": 20,
-    "drew allar": 20,
-    "will shipley": 20,
-    "treylon burks": 19,
-    "jalen milroe": 19,
-    "cole payton": 19,
-    "xavier hutchinson": 18,
-    "savion williams": 18,
-    "jack strand": 18,
-    "jaylen wright": 18,
-    "cade klubnik": 18,
-    "kendrick bourne": 18,
-    "evan engram": 16,
-    "christian kirk": 15,
-    "mack hollins": 15,
-    "elijah arroyo": 15,
-    "haynes king": 15,
-    "calvin austin": 14,
-    "sione vaki": 14,
-    "justin fields": 14,
-    "demarcus robinson": 14,
-    "emanuel wilson": 14,
-    "bam knight": 14,
-    "jalon daniels": 14,
-    "jameis winston": 14,
-    "david njoku": 14,
+    "demario douglas": 87,
+    "elic ayomanor": 85,
+    "kyler murray": 83,
+    "seth mcgowan": 83,
+    "kaleb johnson": 81,
+    "tank bigsby": 81,
+    "chimere dike": 79,
+    "tyjae spears": 78,
+    "dalton schultz": 77,
+    "jalen mcmillan": 76,
+    "jack bech": 75,
+    "rashod bateman": 75,
+    "cyrus allen": 74,
+    "bryce lance": 73,
+    "mason taylor": 67,
+    "zachariah branch": 66,
+    "kendrick bourne": 66,
+    "adam randall": 64,
+    "ray davis": 61,
+    "xavier hutchinson": 61,
+    "greg dulcich": 57,
+    "geno smith": 56,
+    "matt hibner": 56,
+    "keaton mitchell": 51,
+    "jauan jennings": 50,
+    "colby parkinson": 50,
+    "alvin kamara": 47,
+    "kyle williams": 46,
+    "jacoby brissett": 46,
+    "cade otton": 46,
+    "j k dobbins": 45,
+    "marshawn lloyd": 42,
+    "tez johnson": 40,
+    "kevin coleman": 38,
+    "emanuel wilson": 36,
+    "darnell mooney": 36,
+    "joe milton": 36,
+    "elijah sarratt": 34,
+    "carson beck": 33,
+    "roman wilson": 33,
+    "samaje perine": 32,
+    "marlin klein": 32,
+    "deshaun watson": 31,
+    "troy franklin": 31,
+    "tyquan thornton": 31,
+    "nate boerkircher": 31,
+    "jalen nailor": 29,
+    "mike gesicki": 28,
+    "treylon burks": 28,
+    "skyler bell": 27,
+    "david njoku": 27,
+    "chris brazzell": 26,
+    "jaylen wright": 26,
+    "will shipley": 25,
+    "cole payton": 25,
+    "barion brown": 24,
+    "sam roush": 23,
+    "raheim sanders": 23,
+    "sione vaki": 23,
+    "drew allar": 23,
+    "tommy tremble": 21,
+    "drew lock": 20,
+    "justice hill": 20,
+    "tory horton": 20,
+    "christian kirk": 19,
+    "kaytron allen": 19,
+    "bam knight": 18,
+    "tyson bagent": 17,
+    "savion williams": 17,
+    "colbie young": 17,
+    "calvin ridley": 16,
+    "mack hollins": 16,
+    "jordan james": 16,
+    "marcus mariota": 15,
+    "marvin mims": 15,
+    "jalen milroe": 15,
+    "cade klubnik": 15,
+    "sean tucker": 14,
+    "dohnte meyers": 13,
     "cooper kupp": 13,
-    "marvin mims": 13,
-    "james conner": 13,
-    "jordan watkins": 12,
-    "eli heidenreich": 12,
-    "taylen green": 12,
     "trevor etienne": 12,
-    "justice hill": 11,
-    "austin ekeler": 11,
-    "joe flacco": 11,
+    "evan engram": 12,
+    "devontez walker": 12,
+    "tua tagovailoa": 12,
+    "jahan dotson": 12,
+    "ty johnson": 11,
+    "darius slayton": 11,
+    "cole kmet": 11,
+    "isiah pacheco": 11,
+    "isaiah davis": 11,
+    "elijah arroyo": 10,
+    "malik davis": 10,
+    "tommy devito": 10,
+    "theo johnson": 10,
+    "justin fields": 10,
     "jalen royals": 10,
-    "dohnte meyers": 10,
-    "hollywood brown": 10,
-    "nate boerkircher": 10,
-    "devin neal": 10,
-    "colbie young": 10,
-    "zavion thomas": 10,
+    "james conner": 10,
     "josh cuevas": 10,
-    "andrei iosivas": 9,
-    "isaiah bond": 9,
-    "cole kmet": 9,
-    "darius slayton": 9,
-    "jordan james": 9,
-    "sean tucker": 8,
-    "devontez walker": 8,
-    "kaytron allen": 8,
-    "tanner koziol": 8,
-    "theo johnson": 8,
-    "jordan whittington": 8,
-    "lan larison": 8,
-    "devin singletary": 7,
-    "efton chism": 7,
-    "charlie kolar": 7,
-    "jerome ford": 7,
-    "demond claiborne": 7,
-    "isiah pacheco": 7,
-    "tyler higbee": 7,
-    "gardner minshew": 7,
+    "max hurleman": 10,
+    "taylen green": 9,
+    "charlie kolar": 9,
+    "jack endries": 9,
+    "jameis winston": 9,
+    "jalon daniels": 8,
+    "hollywood brown": 8,
+    "roschon johnson": 8,
+    "demarcus robinson": 8,
+    "kalif raymond": 8,
     "chris brooks": 7,
-    "isaiah davis": 7,
-    "kendre miller": 7,
-    "ben sinnott": 6,
-    "najee harris": 6,
-    "brenen thompson": 6,
-    "roschon johnson": 6,
-    "barion brown": 6,
+    "noah fant": 7,
+    "darius cooper": 7,
+    "lan larison": 7,
+    "brashard smith": 7,
+    "jordan watkins": 7,
+    "audric estime": 7,
+    "efton chism": 7,
+    "devin singletary": 7,
+    "andrei iosivas": 6,
+    "mason rudolph": 6,
+    "demond claiborne": 6,
+    "corey kiner": 6,
+    "brycen tremayne": 6,
+    "dawson knox": 6,
+    "tai felton": 6,
     "kyle mccord": 6,
-    "quinn ewers": 6,
-    "malik davis": 6,
-    "darren waller": 6,
-    "brashard smith": 6,
-    "trey benson": 6,
-    "raheim sanders": 6,
-    "jaydon blue": 6,
-    "jalen tolbert": 6,
-    "spencer rattler": 6,
-    "jack endries": 5,
-    "jarquez hunter": 5,
-    "justin joly": 5,
-    "malik benson": 5,
-    "tutu atwell": 5,
-    "tanner mckee": 5,
-    "j mari taylor": 5,
-    "isaac guerendo": 5,
-    "mason rudolph": 5,
-    "j michael sturdivant": 5,
-    "xavier legette": 5,
-    "luke mccaffrey": 5,
-    "keandre lambert smith": 5,
-    "audric estime": 5,
-    "will howard": 5,
-    "jaylin lane": 5,
-    "george holani": 5,
-    "deion burks": 4,
-    "dj giddens": 4,
-    "cedric tillman": 4,
-    "jahan dotson": 4,
-    "lequint allen": 4,
-    "dyami brown": 4,
-    "tommy tremble": 4,
-    "ty johnson": 4,
-    "riley leonard": 4,
+    "george holani": 6,
+    "xavier legette": 6,
+    "dj giddens": 5,
+    "trey benson": 5,
+    "brenen thompson": 5,
+    "darren waller": 5,
+    "riley leonard": 5,
+    "aaron rodgers": 5,
+    "calvin austin": 5,
+    "kendre miller": 5,
+    "jalen tolbert": 5,
+    "deion burks": 5,
+    "keandre lambert smith": 4,
+    "cody white": 4,
+    "spencer rattler": 4,
+    "jake tonges": 4,
+    "quinn ewers": 4,
+    "jordan whittington": 4,
     "john metchie": 4,
-    "olamide zaccheaus": 4,
-    "tai felton": 4,
-    "noah fant": 4,
-    "kalif raymond": 4,
-    "eric rivers": 4,
-    "dont e thornton": 4,
-    "noah gray": 4,
-    "jeff caldwell": 4,
-    "tahj brooks": 4,
-    "garrett nussmeier": 4,
-    "emari demercado": 4,
-    "tyren montgomery": 4,
-    "isaiah williams": 3,
-    "erick all": 3,
-    "kendrick law": 3,
-    "thomas fidone": 3,
-    "tommy devito": 3,
-    "darius cooper": 3,
-    "reggie virgil": 3,
-    "brevyn spann ford": 3,
-    "jacob cowing": 3,
-    "dameon pierce": 3,
-    "cj daniels": 3,
-    "deandre hopkins": 3,
-    "joshua palmer": 3,
-    "kavontae turpin": 3,
-    "ja tavion sanders": 3,
-    "mitchell evans": 3,
-    "zach ertz": 3,
-    "corey kiner": 3,
-    "dawson knox": 3,
-    "seydou traore": 3,
-    "jake tonges": 3,
-    "jonnu smith": 3,
-    "cj donaldson": 3,
-    "dillon gabriel": 3,
-    "davis allen": 3,
-    "trey lance": 3,
+    "eli heidenreich": 4,
+    "tyler higbee": 4,
+    "austin ekeler": 4,
+    "bo melton": 4,
     "davis mills": 3,
-    "jaren kanak": 3,
-    "jake bobo": 3,
+    "xavier smith": 3,
+    "tanner koziol": 3,
+    "tanner mckee": 3,
+    "malik benson": 3,
+    "brevyn spann ford": 3,
+    "harrison wallace": 3,
+    "luke mccaffrey": 3,
+    "tutu atwell": 3,
+    "isaiah bond": 3,
+    "trey lance": 3,
+    "zavion thomas": 3,
+    "najee harris": 3,
+    "dameon pierce": 3,
+    "anthony gould": 3,
+    "noah gray": 3,
+    "cj daniels": 3,
+    "lequint allen": 3,
+    "gardner minshew": 3,
+    "myles price": 3,
+    "tahj brooks": 3,
+    "garrett nussmeier": 3,
+    "xavier restrepo": 3,
+    "cj donaldson": 3,
+    "jam miller": 3,
     "dylan laube": 3,
-    "kareem hunt": 3,
-    "carson wentz": 3,
-    "nick westbrook ikhine": 3,
-    "joe royer": 3,
+    "sam ehlinger": 3,
+    "jake bobo": 3,
+    "devin neal": 3,
+    "ameer abdullah": 3,
+    "ben sinnott": 3,
+    "mitchell evans": 3,
+    "dillon gabriel": 3,
+    "jaylin lane": 3,
+    "erick all": 3,
+    "joe flacco": 3,
+    "reggie virgil": 3,
+    "isaac guerendo": 3,
     "jaleel mclaughlin": 3,
-    "roman hemby": 3,
-    "jake browning": 2,
-    "dean connors": 2,
-    "luke musgrave": 2,
-    "zach wilson": 2,
-    "aidan o connell": 2,
+    "andy dalton": 3,
+    "jacob cowing": 3,
+    "kareem hunt": 3,
+    "thomas fidone": 3,
+    "ja tavion sanders": 3,
+    "emari demercado": 3,
+    "tyler huntley": 3,
+    "isaiah williams": 3,
+    "roman hemby": 2,
+    "will howard": 2,
+    "kavontae turpin": 2,
+    "jonnu smith": 2,
+    "blake whiteheart": 2,
     "sam howell": 2,
-    "will levis": 2,
-    "joe mixon": 2,
-    "dallen bentley": 2,
+    "j michael sturdivant": 2,
+    "jaydon blue": 2,
+    "jerome ford": 2,
     "kenny pickett": 2,
-    "jam miller": 2,
-    "foster moreau": 2,
+    "j mari taylor": 2,
+    "jack strand": 2,
+    "joshua palmer": 2,
     "elijah higgins": 2,
-    "dj rodgers": 2,
-    "tyler badie": 2,
-    "elijah moore": 2,
-    "michael trigg": 2,
-    "robert henry": 2,
-    "austin hooper": 2,
-    "jimmy garoppolo": 2,
-    "andy dalton": 2,
-    "jarrett stidham": 2,
-    "will kacmarek": 2,
-    "tyrod taylor": 2,
-    "jimmy horn": 2,
+    "jarquez hunter": 2,
+    "luke musgrave": 2,
+    "joe fagnano": 2,
+    "haynes king": 2,
+    "justin joly": 2,
+    "dallen bentley": 2,
+    "jalen brooks": 2,
     "jared wiley": 2,
-    "cade stover": 2,
-    "greg dortch": 2,
-    "josh oliver": 2,
-    "sam ehlinger": 2,
-    "brady cook": 2,
-    "adam trautman": 2,
-    "mitchell trubisky": 2,
-    "skyy moore": 2,
-    "josh johnson": 2,
-    "carsen ryan": 2,
-    "dae quan wright": 2,
-    "raheem mostert": 2,
-    "jeremy mcnichols": 2,
-    "rasheen ali": 2,
-    "elijah mitchell": 2,
-    "josh whyle": 2,
-    "john michael gyllenborg": 2,
-    "brandin cooks": 2,
-    "kurtis rourke": 2,
-    "nick mullens": 2,
+    "bauer sharp": 2,
+    "zach wilson": 2,
+    "olamide zaccheaus": 2,
+    "joe mixon": 2,
+    "joshua dobbs": 2,
     "luke schoonmaker": 2,
-    "daniel bellinger": 2,
-    "jaydn ott": 2,
-    "xavier restrepo": 2,
-    "brock wright": 2,
-    "jelani woods": 2,
-    "jeremy ruckert": 2,
-    "riley nowakowski": 2,
-    "van jefferson": 2,
-    "ashton dulin": 2,
-    "kyle allen": 2,
-    "phil mafah": 2,
+    "carson wentz": 2,
+    "cade stover": 2,
+    "lil jordan humphrey": 2,
+    "elijah mitchell": 2,
+    "michael trigg": 2,
+    "joe royer": 2,
+    "tyler badie": 2,
+    "aidan o connell": 2,
+    "tylan wallace": 2,
+    "davis allen": 2,
+    "jeremy mcnichols": 2,
     "hunter long": 2,
-    "malachi corley": 2,
-    "jalin hyatt": 2,
-    "bo melton": 2,
-    "stetson bennett": 2,
+    "will levis": 2,
+    "kaden wetjen": 2,
+    "adam trautman": 2,
+    "brady cook": 2,
+    "tim patrick": 2,
+    "jarrett stidham": 2,
+    "foster moreau": 2,
+    "brandin cooks": 2,
     "grant calcaterra": 2,
+    "quintin morris": 2,
+    "mitchell trubisky": 2,
+    "ashton dulin": 2,
     "khalil herbert": 2,
-    "antonio gibson": 2,
-    "tanner hudson": 2,
+    "dean connors": 2,
+    "tyrod taylor": 2,
+    "ben skowronek": 2,
     "jawhar jordan": 2,
+    "kyle allen": 2,
+    "devin duvernay": 2,
+    "a j dillon": 2,
+    "robert henry": 2,
+    "michael carter": 2,
+    "austin hooper": 2,
+    "behren morton": 2,
+    "jonathan mingo": 2,
+    "kurtis rourke": 2,
+    "chris moore": 2,
+    "jaydn ott": 2,
+    "jacob saylors": 2,
+    "deejay dallas": 2,
+    "brevin jordan": 2,
+    "stetson bennett": 2,
+    "cedric tillman": 2,
+    "desmond reid": 2,
+    "zach ertz": 2,
+    "josh whyle": 2,
+    "harrison bryant": 2,
+    "case keenum": 2,
+    "greg dortch": 2,
+    "anthony tyus": 2,
+    "tyren montgomery": 2,
     "tyler goodson": 2,
-    "tyler conklin": 2,
-    "miles sanders": 1,
-    "salvon ahmed": 1,
-    "damien martinez": 1,
-    "marquez valdes scantling": 1,
-    "sterling shepard": 1,
-    "desmond reid": 1,
-    "michael carter": 1,
-    "ty chandler": 1,
-    "harrison bryant": 1,
-    "deejay dallas": 1,
-    "zamir white": 1,
-    "zack moss": 1,
-    "alexander mattison": 1,
-    "kylen granson": 1,
-    "arian smith": 1,
-    "tim patrick": 1,
-    "caleb lohner": 1,
-    "case keenum": 1,
-    "ameer abdullah": 1,
-    "stone smartt": 1,
-    "brevin jordan": 1,
-    "drew sample": 1,
-    "hassan haskins": 1,
-    "cam akers": 1,
-    "durham smythe": 1,
-    "taysom hill": 1,
-    "sean clifford": 1,
-    "mo alie cox": 1,
-    "rj maryland": 1,
-    "zay jones": 1,
-    "a j dillon": 1,
-    "jackson hawes": 1,
-    "julian hill": 1,
-    "will dissly": 1,
-    "kenny mcintosh": 1,
-    "sincere mccormick": 1,
-    "luke farrell": 1,
-    "charlie woerner": 1,
-    "jamari thrash": 1,
-    "tip reiman": 1,
-    "jonathan mingo": 1,
-    "dare ogunbowale": 1,
-    "john bates": 1,
-    "david moore": 1,
+    "noah whittington": 2,
+    "john michael gyllenborg": 2,
+    "kylen granson": 2,
+    "theo wease": 1,
+    "antonio gibson": 1,
+    "carsen ryan": 1,
+    "daniel bellinger": 1,
     "pierre strong": 1,
-    "moliki matavao": 1,
+    "julius chestnut": 1,
+    "rasheen ali": 1,
+    "josh oliver": 1,
+    "jeremy ruckert": 1,
+    "mitch tinsley": 1,
+    "phil mafah": 1,
+    "will kacmarek": 1,
+    "jelani woods": 1,
+    "tyler conklin": 1,
+    "elijah moore": 1,
+    "damien martinez": 1,
+    "brock wright": 1,
+    "dyami brown": 1,
+    "hassan haskins": 1,
+    "tanner hudson": 1,
+    "laquon treadwell": 1,
+    "miles sanders": 1,
+    "andrew armstrong": 1,
+    "luke farrell": 1,
+    "zamir white": 1,
+    "raheem mostert": 1,
+    "stone smartt": 1,
+    "cam akers": 1,
+    "patrick taylor": 1,
+    "kene nwangwu": 1,
+    "alexander mattison": 1,
     "lucas krull": 1,
-    "jaheim bell": 1,
-    "johnny wilson": 1,
-    "will mallory": 1,
+    "mo alie cox": 1,
+    "zack moss": 1,
+    "moliki matavao": 1,
+    "ronnie rivers": 1,
+    "ty chandler": 1,
     "drew ogletree": 1,
-    "johnny mundt": 1,
-    "jake briningstool": 1,
-    "tyler scott": 1,
-    "eric gray": 1,
     "payne durham": 1,
-    "evan hull": 1,
-    "luke lachey": 1,
-    "dominic lovett": 1,
+    "tip reiman": 1,
+    "seydou traore": 1,
+    "caleb lohner": 1,
+    "eric gray": 1,
+    "riley nowakowski": 1,
     "craig reynolds": 1,
-    "jalin conyers": 1,
-    "gus edwards": 1,
-    "gavin bartholomew": 1,
+    "kenny mcintosh": 1,
+    "durham smythe": 1,
+    "will mallory": 1,
+    "dare ogunbowale": 1,
+    "jackson hawes": 1,
+    "drew sample": 1,
+    "lew nichols": 1,
+    "keaontay ingram": 1,
+    "johnny mundt": 1,
+    "salvon ahmed": 1,
+    "charlie woerner": 1,
+    "travis homer": 1,
     "eric saubert": 1,
-    "tylan wallace": 1,
-    "ben skowronek": 1,
-    "trey sermon": 1,
-    "charlie jones": 1,
-    "scotty miller": 1,
-    "jaret patterson": 1,
-    "derius davis": 1,
+    "john bates": 1,
+    "deneric prince": 1,
+    "julian hill": 1,
+    "evan hull": 1,
+    "sincere mccormick": 1,
     "marcus yarns": 1,
-    "carson steele": 1,
-    "justin watson": 1,
+    "gus edwards": 1,
     "jack stoll": 1,
-    "devin culp": 1,
-    "gerald everett": 1,
+    "carson steele": 1,
     "james mitchell": 1,
-    "k j osborn": 1,
+    "kendall milton": 1,
     "connor heyward": 1,
-    "quintin morris": 1,
-    "bub means": 1,
-    "devin duvernay": 1,
-    "braxton berrios": 1,
-    "cody schrader": 1,
+    "trey sermon": 1,
     "ian thomas": 1,
     "clyde edwards helaire": 1,
     "teagan quitoriano": 1,
-    "irv smith": 1,
-    "keaontay ingram": 1,
-    "deneric prince": 1,
+    "darrynton evans": 1,
     "cordarrelle patterson": 1,
-    "velus jones": 1,
-    "israel abanikanda": 1,
-    "kendall milton": 1,
-    "donald parham": 1,
-    "xavier gipson": 1,
-    "deuce vaughn": 1,
-    "quez watkins": 1,
-    "mecole hardman": 1,
     "blake watson": 1,
-    "shane zylstra": 1,
+    "cody schrader": 1,
+    "deuce vaughn": 1,
+    "keilan robinson": 1,
+    "jaret patterson": 1,
     "frank gore": 1,
-    "ronnie rivers": 1,
-    "tejhaun palmer": 1,
-    "julius chestnut": 0,
-    "keilan robinson": 0,
-    "kene nwangwu": 0,
-    "jeff wilson": 0,
-    "d ernest johnson": 0,
-    "travis homer": 0,
-    "darrynton evans": 0,
-    "chase edmonds": 0,
+    "gary brightwell": 1,
+    "trayveon williams": 1,
+    "jashaun corbin": 0,
     "nyheim miller hines": 0,
+    "jermar jefferson": 0,
+    "israel abanikanda": 0,
     "michael wiley": 0,
+    "d ernest johnson": 0,
+    "jeff wilson": 0,
     "jamycal hasty": 0,
-    "gary brightwell": 0,
-    "trayveon williams": 0,
-    "lew nichols": 0,
-    "jashaun corbin": 0
+    "chase edmonds": 0
   },
   "pickValues": {
-    "2026-1.01": 6336,
-    "2026-1.02": 5614,
-    "2026-1.03": 4552,
-    "2026-1.04": 3703,
-    "2026-1.05": 3023,
-    "2026-1.06": 2476,
-    "2027-1": 2156,
-    "2026-1.07": 2034,
-    "2028-1": 1725,
-    "2026-1.08": 1677,
-    "2026-1.09": 1387,
-    "2026-1.10": 1150,
-    "2026-2.01": 670,
-    "2026-2.02": 563,
-    "2026-2.03": 475,
-    "2026-2.04": 401,
-    "2026-2.05": 340,
-    "2026-2.06": 290,
-    "2027-2": 259,
-    "2026-2.07": 247,
-    "2026-2.08": 212,
-    "2028-2": 207,
-    "2026-2.09": 182,
-    "2026-2.10": 157,
-    "2026-3.01": 102,
-    "2026-3.02": 89,
-    "2026-3.03": 78,
-    "2026-3.04": 68,
-    "2026-3.05": 60,
-    "2026-3.06": 53,
-    "2027-3": 48,
-    "2026-3.07": 46,
-    "2026-3.08": 41,
-    "2028-3": 38,
-    "2026-3.09": 37,
-    "2026-3.10": 33,
-    "2026-4.01": 23,
-    "2026-4.02": 21,
-    "2026-4.03": 19,
-    "2026-4.04": 17,
-    "2026-4.05": 16,
-    "2026-4.06": 14,
-    "2027-4": 13,
-    "2026-4.07": 13,
-    "2026-4.08": 12,
-    "2026-4.09": 11,
-    "2028-4": 11,
-    "2026-4.10": 10,
-    "2026-5.01": 8,
-    "2026-5.02": 8,
-    "2026-5.03": 7,
-    "2026-5.04": 7,
+    "2026-1.01": 6240,
+    "2026-1.02": 5492,
+    "2026-1.03": 4466,
+    "2026-1.04": 3643,
+    "2026-1.05": 2983,
+    "2026-1.06": 2450,
+    "2027-1": 2139,
+    "2026-1.07": 2019,
+    "2028-1": 1711,
+    "2026-1.08": 1669,
+    "2026-1.09": 1384,
+    "2026-1.10": 1152,
+    "2026-2.01": 676,
+    "2026-2.02": 570,
+    "2026-2.03": 482,
+    "2026-2.04": 409,
+    "2026-2.05": 348,
+    "2026-2.06": 297,
+    "2027-2": 266,
+    "2026-2.07": 254,
+    "2026-2.08": 218,
+    "2028-2": 212,
+    "2026-2.09": 188,
+    "2026-2.10": 162,
+    "2026-3.01": 106,
+    "2026-3.02": 93,
+    "2026-3.03": 82,
+    "2026-3.04": 72,
+    "2026-3.05": 63,
+    "2026-3.06": 56,
+    "2027-3": 51,
+    "2026-3.07": 49,
+    "2026-3.08": 44,
+    "2028-3": 41,
+    "2026-3.09": 39,
+    "2026-3.10": 35,
+    "2026-4.01": 25,
+    "2026-4.02": 23,
+    "2026-4.03": 21,
+    "2026-4.04": 19,
+    "2026-4.05": 17,
+    "2026-4.06": 16,
+    "2027-4": 15,
+    "2026-4.07": 14,
+    "2026-4.08": 13,
+    "2026-4.09": 12,
+    "2028-4": 12,
+    "2026-4.10": 11,
+    "2026-5.01": 9,
+    "2026-5.02": 9,
+    "2026-5.03": 8,
+    "2026-5.04": 8,
     "2026-5.05": 7,
-    "2026-5.06": 6,
+    "2026-5.06": 7,
     "2026-5.07": 6,
     "2027-5": 6,
     "2026-5.08": 6,
-    "2026-5.09": 5,
-    "2026-5.10": 5,
+    "2026-5.09": 6,
+    "2026-5.10": 6,
     "2028-5": 5,
-    "2026-6.01": 6.4,
-    "2026-6.02": 6.4,
-    "2026-6.03": 5.6,
-    "2026-6.04": 5.6,
+    "2026-6.01": 7.2,
+    "2026-6.02": 7.2,
+    "2026-6.03": 6.4,
+    "2026-6.04": 6.4,
     "2026-6.05": 5.6,
-    "2026-6.06": 4.8,
+    "2026-6.06": 5.6,
     "2026-6.07": 4.8,
     "2026-6.08": 4.8,
-    "2026-6.09": 4,
-    "2026-6.10": 4,
+    "2026-6.09": 4.8,
+    "2026-6.10": 4.8,
     "2027-6": 4.8,
     "2028-6": 3.8
   }
